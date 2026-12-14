@@ -1,0 +1,129 @@
+# Makâsıdî Tefsir Anlayışı
+> Makâsıd kavramı, makâsıdü'ş-şerîa ve makâsıdü'l-Kur'an; Kur'an'ın küllî ve cüz'î maksatları; Râzî, Reşîd Rızâ ve İbn Âşûr'un maksat listeleri; makâsıdî (gâî) tefsirin tanımı, tarihçesi, sahabe ve müctehid uygulamaları, meşruiyeti, değeri ve yöntemi.
+
+## Temel Kavramlar
+### Makâsıd
+: Makâsıd = "Kasd" kökünden gelir; yönelmek, hedef, amaç demektir. Kur'an'da bu kökten kelimeler itidal, orta yol, doğru yol ve kolaylık anlamlarında geçer (Lokmân 31/19; Fâtır 35/32; Nahl 16/9; Tevbe 9/42). Terim olarak Şâri'in hükümlerin tümünde veya çoğunda gözettiği amaç, gerekçe, mana ve hikmetlerdir.
+¶ Kavram tefsirde erken dönemde de geçer: **Begavî (ö. 516/1122)** tefsirinin mukaddimesinde "Kur'an'ın maksatlarını elde etmenin şartları"ndan söz eder; **Zemahşerî (ö. 538/1144)** de kavrama yakın bir anlamda yaklaşır. **İbn Âşûr** makâsıdı "bizzat amaçlanan işler ve davranışlar" diye tanımlar.
+### Makâsıdü'ş-şerîa
+: Makâsıdü'ş-şerîa = Şer'î hükümlerin gerektirdiği manalar ve amaçlar; kulların dünya ve ahiret maslahatının gözetilmesi. İbn Âşûr'a göre teşrîin bütün safhalarında gözetilen, belli hükümlerle sınırlı olmayan genel mana ve hikmetlerdir.
+¶ İlk dönem âlimleri ve **Şâtıbî** bile makâsıd için açık bir tanım yapmamıştır. Kavram hikmet, mutlak maslahat, zararın giderilmesi, kolaylık ve **beş küllî esas (din, can, akıl, nesil, mal)** gibi anlamlarda kullanılmıştır. **Hikmet** ile **illet** de ayrılır: Hüküm illete bağlanır; hikmet/maksat ise o hükmün amacı ve sonucudur.
+¶ **Mâtürîdî**'ye göre Allah'ın fiilleri hikmetsiz olmaktan münezzehtir. **Şâtıbî**, istikrâ (tümevarım) yoluyla şeriatın **kulların maslahatı için** konduğu sonucuna varır.
+### Makâsıdü'l-Kur'an
+: Makâsıdü'l-Kur'an = Kur'an'ın ferdin ve toplumun ıslahı için indirildiği en yüce hedefler. Bu hedefler doğrultusunda yapılan tefsire makâsıdî tefsir denir.
+¶ Makâsıdü'ş-şerîa ile makâsıdü'l-Kur'an arasında **umum–husus** ilişkisi vardır: Makâsıdü'ş-şerîa ağırlıkla ahkâm âyetleriyle ilgilenir; makâsıdü'l-Kur'an ise Kur'an'ın **tamamını** maksatları ekseninde okumayı konu alır. Bu yaklaşımın modern dönemdeki başlıca örnekleri Muhammed Abduh ve Reşîd Rızâ'nın **Tefsîrü'l-Menâr**'ı ile İbn Âşûr'un **et-Tahrîr ve't-tenvîr**'idir.
+| Kavram | Kapsamı
+| Makâsıd | Şâri'in hükümlerde gözettiği amaç, gerekçe, mana ve hikmetler
+| Makâsıdü'ş-şerîa | Ağırlıkla ahkâm âyetleri ve fıkhî hükümler
+| Makâsıdü'l-Kur'an | Kur'an'ın tamamı; ferdin ve toplumun ıslahı
+* Makâsıd "kasd" kökündendir: hedef, amaç; terim olarak Şâri'in hükümlerde gözettiği amaç, gerekçe, mana ve hikmetler.
+* Makâsıdü'ş-şerîa ahkâmla, makâsıdü'l-Kur'an Kur'an'ın tamamıyla ilgilidir; aralarında umum–husus ilişkisi vardır.
+* Hüküm illete bağlanır, hikmet/maksat ise hükmün amacıdır; Şâtıbî istikrâ ile şeriatın kulların maslahatı için konduğunu tespit eder.
+
+## Kur'an'ın Küllî ve Cüz'î Maksatları
+¶ Kur'an'ın en üst gayesi **hidayet ve ıslahtır** (Bakara 2/2; Nahl 16/64; İsrâ 17/9; Câsiye 45/20).
+: Küllî maksatlar = Kur'an ve sahih sünnetin doğrudan koyduğu ilkeler ile istikrâ yoluyla elde edilen genel ilkeler.
+: Cüz'î maksatlar = Küllî kaidelerin dayandığı tek tek naslarda ifadesini bulan ilkeler.
+! **Şâtıbî**'ye göre küllî kaide, cüz'îler incelenerek bilinir; cüz'îyi dikkate almadan küllîye ulaşılamaz. Doğru olan, küllî ile cüz'îyi birlikte değerlendirmektir.
+~ Küllî kaidelere örnek hadisler: "Zarar vermek de zarara zararla karşılık vermek de yoktur", "Ameller niyetlere göredir". Fıkıh kaidelerinden örnek: "Meşakkat kolaylığı celbeder", "Zaruretler memnu olanları mubah kılar".
+### Zarûriyyât, hâciyyât, tahsîniyyât
+| Derece | İçeriği
+| Zarûriyyât | Din, nefs (can), akıl, nesil ve malın korunması
+| Hâciyyât | Genişlik ve rahatlık sağlayan ihtiyaçlar
+| Tahsîniyyât | Ahlaki güzellikler, incelikler
+### Âlimlerin saydığı maksatlar
+¶ **Fahreddin Râzî**'ye göre Kur'an'ın bütününden maksat dört şeydir: **ilâhiyyât, meâd, nübüvvet** ve **kaza ve kaderin Allah'a ait olması.**
+¶ **Reşîd Rızâ** Tefsîrü'l-Menâr'da Kur'an'ın maksatlarını on maddede toplar:
+1. Dinin üç rüknünün (Allah'a iman, ahirete iman, salih amel) ıslahı,
+2. Nübüvvet ve risalet anlayışının ıslahı,
+3. İslam'ın fıtrat, akıl, ilim, hürriyet ve gönül dini olduğunun açıklanması,
+4. Toplumsal, insanî ve siyasi ıslah,
+5. İbadet ve yasaklarda bireysel sorumluluk,
+6. Devlet siyasetine dair hükümler,
+7. Malî ve ekonomik ıslah,
+8. Harp nizamının ıslahı,
+9. Kadınlara insanî, dinî ve medenî haklarının verilmesi,
+10. Köleliğin kaldırılması.
+¶ **İbn Âşûr** et-Tahrîr ve't-tenvîr'in mukaddimesinde Kur'an'ın **sekiz** temel maksadını sayar:
+1. İnancın ıslahı ve doğru inancın öğretilmesi,
+2. Ahlakın düzeltilmesi (tehzîb),
+3. Teşrî: genel ve özel hükümlerin konulması,
+4. Ümmetin siyasetinin (toplum düzeninin) korunması,
+5. Geçmiş ümmetlerin kıssaları ve haberleri,
+6. Muhatapları çağlarına uygun biçimde eğitip öğretmek,
+7. Öğüt, uyarı (inzâr) ve müjde (tebşîr),
+8. Peygamber'in doğruluğuna delil olarak Kur'an'ın i'cazı.
+| Âlim | Sayı | Öne çıkan maksatlar
+| Fahreddin Râzî | 4 | İlâhiyyât, meâd, nübüvvet, kaza ve kader
+| Reşîd Rızâ | 10 | İman esaslarının ve nübüvvetin ıslahı, toplumsal–siyasi–ekonomik ıslah, kadın hakları, köleliğin kalkması
+| İbn Âşûr | 8 | İnanç, ahlak, teşrî, ümmetin siyaseti, kıssalar, eğitim, öğüt, i'caz
+### Kur'an'ın başlıca küllî maksatları
+1. **Tevhid:** Allah'ı tanımak ve yalnız O'na kulluk etmek; öteki maksatların dayandığı temeldir. Şirk hem Allah'a hem insana yapılmış bir zulümdür (Lokmân 31/13).
+2. **Fıtrat ve ahlak:** İnsan tevhide elverişli yaratılmıştır (Rûm 30/30); "Her çocuk fıtrat üzere doğar".
+3. **Müsamaha ve din–inanç özgürlüğü:** "Dinde zorlama yoktur" (Bakara 2/256); "Sizin dininiz size, benim dinim bana" (Kâfirûn 109/6); yumuşak söz ve sabırla tebliğ (Âl-i İmrân 3/159; Tâhâ 20/43-44).
+4. **Adalet ve eşitlik:** Adalet hakkı sahibine vermek, ihsan hakkın da üstüne çıkmaktır (Nisâ 4/58). İbn Kayyim'e göre şeriat baştan sona adalet, rahmet, maslahat ve hikmettir.
+5. **Kolaylık:** Kur'an'ın tedrîc ilkesi ve muhataplara kapıyı kapatmayan hitabı.
+* Kur'an'ın en üst gayesi hidayet ve ıslahtır; küllî maksatlar nas ve istikrâdan, cüz'î maksatlar tek tek naslardan elde edilir; Şâtıbî'ye göre küllî cüz'îlerden bilinir.
+* Zarûriyyât: din, can, akıl, nesil, mal; hâciyyât: rahatlık sağlayan ihtiyaçlar; tahsîniyyât: ahlaki güzellikler.
+* Râzî'ye göre Kur'an'ın 4 maksadı: ilâhiyyât, meâd, nübüvvet, kaza ve kader; Reşîd Rızâ 10, İbn Âşûr 8 maksat sayar.
+* İbn Âşûr'un 8 maksadı: inancın ıslahı, ahlakın tehzîbi, teşrî, ümmetin siyaseti, kıssalar, eğitim, öğüt–uyarı–müjde, i'caz.
+* Başlıca küllî maksatlar: tevhid, fıtrat–ahlak, müsamaha ve inanç özgürlüğü, adalet–eşitlik, kolaylık.
+
+## Makâsıdî Tefsirin Tanımı
+: Makâsıdî tefsir = Kur'an'ın lafız, terkip, âyet, sûre ve konularından maksatları çıkararak onu bu maksatlar ekseninde, bütünlüğü içinde açıklayan tefsir yöntemi; Kur'an'ın lafız–maksat ekseninde okunması. Gâî yorum ya da makâsıd merkezli tefsir de denir.
+¶ Vasfî Âşûr Ebû Zeyd'e göre makâsıdî tefsir, kulların maslahatının gerçekleşmesinde Kur'an'dan nasıl yararlanılacağını ve merkezdeki mana ve gayeleri açıklayan yöntemdir. Ali Muhammed Es'ad ise onu Kur'an'ın lafız, terkip, âyet, sûre ve konularından maksatları çıkarıp bütünsel yapıyı açıklamak diye tanımlar.
+¶ **Genel** makâsıdî tefsir tevhid, hidayet, adalet gibi küllî gayelerle; **özel** makâsıdî tefsir ise ibadet, aile, ahlak gibi belli konuların ve sûrelerin maksatlarıyla ilgilenir.
+! Makâsıdî tefsirin klasik tefsirden farkı, nasla ilgili **illet ve hikmet vurgusunun** daha güçlü olmasıdır. Klasik müfessirler, istisnalar dışında, Kur'an'ın genel maksatlarını istikrâ yoluyla tespit etmeye yönelmemişlerdir.
+* Makâsıdî (gâî) tefsir, Kur'an'ı lafız–maksat ekseninde ve bütünlüğü içinde okuyan yöntemdir; klasik tefsirden farkı illet ve hikmete daha güçlü vurgu yapmasıdır.
+* Genel makâsıdî tefsir küllî gayelerle (tevhid, hidayet, adalet), özel makâsıdî tefsir belli konu ve sûrelerin maksatlarıyla ilgilenir.
+
+## Makâsıd Düşüncesinin Tarihçesi
+¶ Kur'an'ı maksatlarıyla anlama çabası **sahabe döneminden** beri vardır; ancak ilk dönemlerde örnekleri örtük olarak bulunur. Bu gelişim dört dönemde ele alınır: erken (sahabe ve tâbiîn), tedvin, klasik ve modern dönem.
+- Kavramın bir terim olarak yerleşmesi **hicrî V. asırda** başlar. İlk isim **Cüveynî (ö. 478/1085)**'dir; onu **Gazzâlî (ö. 505/1111)**, Fahreddin Râzî, İbn Rüşd, Âmidî, **İzz b. Abdisselâm (ö. 660/1262)**, **Karâfî (ö. 684/1285)**, İbn Teymiyye, İbn Kayyim ve özellikle **Şâtıbî (ö. 790/1388)** izler.
+- Tefsir alanında **Taberî** ve **Mâtürîdî**, Hakîm et-Tirmizî ve Âmirî gibi isimlerde de makâsıd düşüncesinin izleri bulunur.
+- Şâtıbî'den sonra makâsıd düşüncesi **durgunluğa** girmiş, bunun istisnası **Şah Veliyyullah Dihlevî** olmuştur.
+- **Modern dönemde** Muhammed Abduh, Reşîd Rızâ ve özellikle **İbn Âşûr** ile yeniden canlanmıştır; İbn Âşûr makâsıdı fıkıhtan ayrı bir ilim dalı olarak ele almıştır.
+>> Sahabe ve tâbiîn: örtük uygulamalar
+>> Hicrî V. asır: terim olarak yerleşir (Cüveynî, Gazzâlî)
+>> Klasik dönem: İzz b. Abdisselâm, Karâfî, İbn Teymiyye, İbn Kayyim, Şâtıbî
+>> Şâtıbî sonrası durgunluk (istisna: Şah Veliyyullah Dihlevî)
+>> Modern dönem: Abduh, Reşîd Rızâ, İbn Âşûr
+### Modern dönemdeki arka plan
+¶ Modern dönemde bu yönelişin öncüleri arasında 19. yüzyıl Osmanlı İslamcıları (Nâmık Kemal, Ali Suâvî, Ziya Paşa) ile Muhammed Abduh'un temsil ettiği klasik İslam modernizmi sayılır. Afgânî ve Abduh'un **el-Urvetü'l-vüskâ**'sındaki yazıları Mehmet Âkif'in tercüme etmesi, bu anlayışın **Sırât-ı Müstakîm / Sebîlürreşâd** aracılığıyla Türkiye'de yayılmasında rol oynamıştır.
+!! Abduh ve Reşîd Rızâ'ya göre klasik tefsirler, Kur'an'ın genel maksatlarını gölgeleyen unsurlarla doludur: i'rab, nahiv ve belâgat ayrıntıları, kelam tartışmaları, usul tahrîcleri, sûfî te'villeri, mezhep taassubu, rivayet yığınları ve İsrâiliyat. Bu eleştiride haklılık payı bulunmakla birlikte, eski tefsirlerdeki bu özellikler Kur'an'ın maksat ekseninde tefsirine engel değildir.
+* Makâsıd düşüncesi hicrî V. asırda Cüveynî ile terimleşti; Gazzâlî, İzz b. Abdisselâm, Karâfî ve özellikle Şâtıbî ile gelişti.
+* Şâtıbî'den sonra durgunluk yaşandı (istisna Şah Veliyyullah Dihlevî); modern dönemde Abduh, Reşîd Rızâ ve İbn Âşûr ile canlandı.
+* Reşîd Rızâ klasik tefsirleri i'rab, kelam, sûfî te'villeri, mezhep taassubu, rivayet yığınları ve İsrâiliyat ile Kur'an'ın maksatlarını gölgelemekle eleştirir.
+
+## Sahabe ve Müctehidlerden Uygulamalar
+- **Hz. Ömer ve Hz. Âişe**, üç talakla boşanan kadının iddet süresince nafaka ve mesken hakkı olmadığını bildiren rivayeti, Talâk 65/1'deki genel hükme aykırı bulduğu için kabul etmemişlerdir.
+- **Hz. Âişe**, "Ölü, yakınlarının ağlaması sebebiyle azap görür" rivayetini reddetmiştir.
+- **Hanefîler**, şeriatın genel ilkelerine uymayan haber-i vâhidleri kabul etmemiştir.
+- Hanefî, Mâlikî ve Hanbelîler, maksat ve küllî kaidelerle örtüşmeyen rivayetleri bırakıp **istihsân, istislâh ve sedd-i zerâi** yöntemlerini kullanmışlardır.
+! Buna göre Kur'an'ın küllî maksatlarına aykırı rivayet ve görüşler kaynak olarak kullanılmamalı; bunların yerine kıyas, istihsân ve içtihad işletilmelidir.
+* Sahabe uygulamaları: Hz. Ömer ve Hz. Âişe, Talâk 65/1'e aykırı bulunan nafaka–mesken rivayetini; Hz. Âişe "ölü yakınlarının ağlamasıyla azap görür" rivayetini kabul etmedi.
+* Hanefî, Mâlikî ve Hanbelîler küllî kaidelere uymayan rivayetlerin yerine istihsân, istislâh ve sedd-i zerâi kullandı.
+
+## Meşruiyeti, Değeri ve Yöntemi
+### Meşruiyeti
+¶ Makâsıdî tefsirin temel dayanağı, Kur'an'ın **tedebbürü** emretmesidir (Nisâ 4/82; Muhammed 47/24; Sâd 38/29). **Kurtubî**'ye göre bu âyetler Kur'an üzerinde düşünmenin farz olduğunu, salt lafızla yetinmeyip maksatlarını bilmeyi gerektirdiğini gösterir; aynı âyetler Kur'an'ın Arap dilinin kabul etmediği anlamlara te'vil edilmesini de yasaklar. Allah'ın muradını tespite yönelik tefsir ne kadar meşruysa makâsıdî tefsir de o kadar meşrudur.
+### Değeri
+- Lafızcı, meşrebî ve mezhebî yorumlarla Kur'an'ın **tahrifini önler.**
+- **İşârî, bâtınî ve keyfî (hevâî)** yorumların önüne geçer.
+- Kur'an'ın **evrensel mesajını** bugünün gündelik ve uzun vadeli sorunlarına taşımayı sağlar.
+- Gayrimüslimlerle **diyalog** ve barış (Hucurât 49/13) gibi meselelerin Kur'an'ın maksatları doğrultusunda yürütülmesine imkân verir.
+¶ Gâî yorumun faydaları ayrıca şöyle sıralanır: İslam'ın yeni durumlar karşısındaki geçerliliğini gösterir, Müslümanlar arasındaki ihtilafları azaltır, hükümlerin arkasındaki hikmeti göstererek imanı güçlendirir ve **öznelliği sınırlar.**
+### Yöntemi
+>> Bir konuyla ilgili bütün âyetler toplanır
+>> Her konunun hedefleri incelenir
+>> Âyet ve sûrelerden en büyük maksat (ana fikir) çıkarılır
+- Rivayet tefsirinin kuralları işletilir; âyetlerin bağlamı ve birbiriyle münasebeti her zaman gözetilir.
+- **Lafız–maksat dengesi** korunur: Maksat lafza, lafız da maksada uymalıdır.
+- Bu denge günümüzde ferdî akıldan çok, yetkin kişilerin birlikte çalıştığı **kolektif akılla** sağlanabilir.
+!! Sınırlar: Arap dilinin kabul etmediği anlamlara te'vilden kaçınılır; Kur'an'ın maksadına aykırı görülen rivayetler reddedilirken dikkatli olunur.
+### Sonuç
+¶ Kur'an insanın tevhid üzere ıslahını ve buna dayanan adil bir toplumu hedefler. Küllî maksatlar ile cüz'î ilkeler birbiriyle çelişmez. Makâsıdî tefsir, Kur'an'ı küllî maksatlar ekseninde okuyan, içtihada dayalı ve günümüzde bir ihtiyaç olarak görülen bir yöntemdir. Gâî yorum esasen fıkhî bir içtihad yöntemi olduğu için klasik tefsirde pek tercih edilmemiş, modern tefsirde ise bir ihtiyaçtan doğarak belirgin bir yöneliş hâline gelmiştir; Kur'an'ın temel amacı dinî, ferdî, içtimaî, siyasi ve hukuki **ıslahtır.**
+* Meşruiyeti: Kur'an tedebbürü emreder (Nisâ 4/82; Muhammed 47/24; Sâd 38/29); Kurtubî'ye göre bu, lafızla yetinmeyip maksatları bilmeyi gerektirir.
+* Değeri: tahrifi ve işârî–bâtınî–keyfî yorumları önler, evrensel mesajı güncel sorunlara taşır; ayrıca ihtilafı azaltır, öznelliği sınırlar.
+* Yöntem: konuyla ilgili âyetler toplanır, hedefler incelenir, ana maksat çıkarılır; lafız–maksat dengesi gözetilir, kolektif akıl önerilir.
+* Gâî yorum fıkhî bir içtihad yöntemi olduğundan klasik tefsirde az, modern tefsirde ihtiyaçtan dolayı çok kullanılmıştır.

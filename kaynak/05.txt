@@ -1,0 +1,119 @@
+# Selefîlerin Kur'an Okuma Biçimi
+> Kur'an okuma biçimleri ve arkalarındaki ekoller; selefin tarifi ve Selefîliğin dönemleri; Selefîliğin tarihî gelişimi (Ömer b. Abdülazîz, Ahmed b. Hanbel, İbn Teymiyye, Muhammed b. Abdülvehhâb); Selefîlerin Kur'an'ı anlama biçimi ve literal okumanın doğurduğu problemler.
+
+## Kur'an Okuma Biçimleri
+¶ Hz. Peygamber'den günümüze kadar Müslümanlar arasında muhtelif Kur'an okuma/anlama biçimleri ortaya çıkmıştır. Temel olarak bunlar:
+1. **Lafzî (literal)** okuma
+2. **Bâtınî** okuma
+3. **Tarihsel** okumadır.
+¶ Bu okuma biçimlerinin arkalarında ekoller vardır: Lafzî okumanın arkasında **Selefîlik**, bâtınî okumanın arkasında **tasavvuf**, tarihsel okumanın arkasında ise **modernistler** vardır.
+| Okuma biçimi | Arkasındaki ekol
+| Lafzî (literal) | Selefîlik
+| Bâtınî | Tasavvuf
+| Tarihsel | Modernistler
+* Üç temel okuma biçimi: lafzî (Selefîlik), bâtınî (tasavvuf), tarihsel (modernistler).
+
+## Selefin Tarifi
+: Selef = Sözlükte "önce gelmek, geçmek, geçmişte kalmak" anlamındaki «سلف» kelimesinden gelir. Istılahta ilim ve fazilet açısından Müslümanların önderleri sayılan sahabe, tâbiûn ve tebe-i tâbiûn için kullanılır.
+¶ Selefîlik kavramının fikrî muhtevası konusunda bir karışıklık vardır: Selefîlik bazen katı gelenekçilik, bazen geleneği inkâr, bazen dini ihya ve hurafelerden arındırma, hatta İslâmî modernizm olarak görülmüştür. Terim, somut bir doktrinden çok, dine **"dışarıdan" giren unsurlara karşı İslâm'ı yeniden inşa etme** niyetini anlatır. Bu niyetin iki unsuru öne çıkar: her şeyi Kur'an, sünnet ve şeriata indirgeyip kaynakları **mutlak bir lafızcılıkla** ele almak ve saf geleneğe sonradan eklenen her şeyi, zararsız olsa bile **bid'at** sayıp kökten silmek istemek. Bu yüzden Selefîliğin geçmişten bugüne en belirgin özelliği **militan bir retçiliktir.**
+* Selef: ilim ve fazilette önder sayılan sahabe, tâbiûn ve tebe-i tâbiûn.
+* Selefîlik, dışarıdan gelen unsurlara karşı dini ilk toplumun "saflığına" döndürme niyetidir; mutlak lafızcılık ve eklenen her şeyi bid'at sayma iki temel unsurudur.
+
+## Selefîliğin Dönemleri
+¶ Selefîliğin 3 dönemi vardır:
+1. **İlk dönem / Mütekaddimûn Selefiyyesi:** Ehl-i hadîs ekolüdür. Bu ekol ayrıca Ashâb-ı hadîs, Ehl-i eser, Ehl-i sünnet-i hâssa gibi farklı isimlerle de anılmaktadır.
+2. **Klasik dönem / Müteahhirûn Selefiyyesi:** Hicrî VI. asrın ikinci yarısı itibariyle **İbn Teymiyye** ile başlar ve hicrî XIV. asra kadar devam eder. İbn Teymiyye ve İbn Kayyim'in çalışmalarıyla sonraki dönemlerde ehl-i hadis ekolü **sistematik Selefîliğe** dönüşmüştür. Esasında İbn Teymiyye ve İbn Kayyim, katı lafızcı bir yaklaşımdan Kur'an ve Sünnet çerçevesinde dinî bir akılcılığa geçiş yapmıştır. Selefin görüşlerine bağlılık hususundaki vurguları sebebiyle ehl-i hadis yerine **Selefî** adıyla anılmışlardır. Selefiyye kavramının ilk kullanımının İbn Teymiyye ile başladığı veya en azından kavramsal içeriğe ilk olarak İbn Teymiyye ile kavuştuğu ifade edilmiştir.
+3. **Yeni / Çağdaş Selefiyye (Neo-Selefiyye):** XIX. yüzyılın son çeyreğinden itibaren ortaya çıkan, özellikle Mısır merkezli İslâmî hareketler, çağdaş araştırmacılar tarafından "selef" ve "Selefîlik" vurgusu yapmalarından dolayı Selefiyye ile ilişkilendirilmişlerdir.
+| Dönem | Adı | Temsilci / özellik
+| İlk dönem | Mütekaddimûn Selefiyyesi | Ehl-i hadis (Ashâb-ı hadis, Ehl-i eser, Ehl-i sünnet-i hâssa)
+| Klasik dönem | Müteahhirûn Selefiyyesi | Hicrî VI. asrın 2. yarısı – XIV. asır; İbn Teymiyye, İbn Kayyim
+| Yeni dönem | Neo-Selefiyye | XIX. yy son çeyreği; Mısır merkezli hareketler
+* Selefîliğin üç dönemi: Mütekaddimûn (ehl-i hadis), Müteahhirûn (İbn Teymiyye ile başlar, hicrî XIV. asra kadar), Neo-Selefiyye (XIX. yy sonu, Mısır merkezli).
+* Selefiyye kavramı ilk kez İbn Teymiyye ile kullanıldı ya da içeriğine onunla kavuştu; İbn Teymiyye ve İbn Kayyim ehl-i hadisi sistematik Selefîliğe dönüştürdü.
+
+## Selefîliğin Tarihî Gelişimi
+### Eser taraftarları ve Ömer b. Abdülazîz
+¶ Selefîlik, selef dönemini bir **"altın çağ"** olarak görme fikri üzerine kurulur. Dinî düşünce zamanla başka din ve felsefelerle temas edip tefsir ve te'vil faaliyetleriyle geliştikçe, bu gelişmeye karşı ilk neslin sadeliğine dönmeyi isteyen bir **itiraz** doğmuştur; İslam dünyasında bu itiraz, kelam ve fıkhın gelişmesine tepki olarak ilk iki-üç neslin dinî otorite kabul edilmesi şeklinde görülür.
+¶ Selef fikrinin dinî bir içerik kazanmaya başladığı dönem olarak **Ömer b. Abdülazîz (ö. 101/720)** dönemi gösterilir. Farklı yollar çıktığını gören halife, "müminlerin yolunun" belirlenmesini gerekli görmüş; selef döneminde ortaya konmuş sünnetlere uymayı, **"ihyâ-yı sünnet ve imâte-i bid'at"**i (sünneti canlandırıp yenilikleri ortadan kaldırmayı) öne çıkarmıştır. Bu yönelişi adlandırmak için kaynaklarda **"ehlü'l-eser", "ehlü'l-hadis", "ashâbü'l-hadis"** kavramları kullanılmıştır. Eser taraftarlığı; sahabe ve tâbiînden gelen rivayetlere uymak, re'y ve akıl yürütmeyi terk etmektir. Bu sebeple bunlara **"ehlü'r-rivâye"** de denmiştir.
+### İlk imam: Ahmed b. Hanbel
+¶ Selefîler **Ahmed b. Hanbel**'i hareketin ilk imamı sayar; hadis taraftarlığı onunla III. asırda olgunluğa ulaşmıştır. "Kur'an mahluktur" görüşüne karşı ezelî kelâm fikrini savunduğu için ashâbü'l-hadis onunla özdeşleşmiştir. Onun temsil ettiği anlayışta bilgi ve düşünce, vahyedilmiş metnin ve sünnetin **lafızları çerçevesine** hasredilmiş; hadis neredeyse Kur'an kadar değerli hâle gelmiş ve fıkıhta re'y alanı daralmıştır.
+### İkinci imam: İbn Teymiyye
+¶ **İbn Teymiyye (ö. 728/1328)** Selefîlerin "ikinci imamı"dır. Tevhidi, itikadî mezheplerden farklı olarak **dinî-içtimaî bir prensip** olarak sunmuş; dinde insanların re'y ve görüşlerine göre hareket etmeyi şirk kapsamında görmüştür. Ona göre **"selefî cihet"**, dinin asıllarında aklı esas alan yeni yönelişlere karşı Kitap ve sünnete dönmek; Allah hakkında re'y ile konuşmamak, sahabe ve tâbiînin yolunu izlemek, mantık, felsefe ve kelamı bırakmaktır. Haberî sıfatlarda nasların zahirine tutunur; örneğin "Allah göklerin ve yerin nurudur" âyetindeki nuru ve dünya semasına inme hadisindeki "inme"yi te'vil etmez.
+¶ İbn Teymiyye'nin "sahih akıl" vurgusu da akla bağımsız bir değer verdiği anlamına gelmez; esas olan nakildir, akıl yalnızca idrak ve tasdik eder. Bu görüşü, akıl ile naklin çatıştığında aklın tercih edileceğini söyleyen Fahreddin Râzî'ye reddiye olarak dile getirmiştir. Vahdet-i vücûdu bid'at saymış, kelamcıları felsefecilerin delillerine güvenmekle eleştirmiştir. Moğolları Müslüman olduklarını söyledikleri halde İslâm dışı sayıp onlara karşı savaşmayı vacip görmesi, sonraki dönemde siyasal hareketlere ilham vermiştir.
+### Muhammed b. Abdülvehhâb ve Vehhâbîlik
+¶ **Muhammed b. Abdülvehhâb (1703-1787)**'ın hareketi, ilhamını Hanbelî ekolünden alır ve Selefiyye'nin en önemli kaynaklarından biridir. İbn Teymiyye gibi tevhidi **amelî açıdan** değerlendirmiştir (**tevhîd-i amelî**): Allah ve Peygamber'in emirleri dışında emir ve yasak tanımamak, Peygamber devrinde olmayan her şeyi bid'at saymak, tevessülü terk etmek. Tevhidi yalnız bir itikad olarak görmeyi şirk sayan bu anlayış, bid'atle mücadeleyi Müslümanlara karşı savaşa dönüştürmüştür. Ona göre kesin delil, Kur'an ve hadisin te'vilden uzak **zahirî** hükümleridir; mezhep taklidi şirk gibidir.
+¶ Hareketin siyasi yüzü, **Osmanlı hilafetini** gerçek dini temsil etmeyen bir yapı sayıp ona karşı ayaklanmayı vacip görmesidir; bu yüzden Arap milliyetçiliğinin hazırlık aşaması olarak da değerlendirilmiştir. İbn Suud ile kurulan ittifak Hicaz'ın ele geçirilmesini sağlamış; Selefîlik bundan sonra hem militan bir davet hareketi hem de Suud devletini meşrulaştıran bir "devlet dini" niteliği kazanmıştır.
+### Günümüz Selefîliği
+¶ Bugün Selefîlik geniş bir yelpaze oluşturur: bir uçta yalnız ibadetin saflaştırılması üzerinde duran **muhafazakârlar**, ortada davet ve tebliği eksen alan **"vaiz militanlar"** (Tebliğ Cemaati, Hizbü't-Tahrîr), öbür uçta Batı'ya karşı savaş öngören **cihatçılar** bulunur.
+| Aşama | Temsilci | Ayırt edici yönü
+| Eser taraftarlığı | Ömer b. Abdülazîz dönemi (ö. 101/720) | Selef fikri dinî içerik kazanır; ehlü'l-eser, ehlü'l-hadis
+| İlk imam | Ahmed b. Hanbel | Ezelî kelâm; bilgi lafızlarla sınırlanır
+| İkinci imam | İbn Teymiyye (ö. 728/1328) | Re'y şirktir; "selefî cihet"; Selefiyye kavramı
+| Vehhâbîlik | Muhammed b. Abdülvehhâb (1703-1787) | Tevhîd-i amelî; Osmanlı'ya isyan; Suud ittifakı
+| Günümüz | Muhafazakârlar · vaiz militanlar · cihatçılar | Geniş yelpaze
+* Selef fikri Ömer b. Abdülazîz (ö. 101/720) döneminde dinî içerik kazandı; ehlü'l-eser/ehlü'l-hadis rivayete uyup re'yi terk eder (ehlü'r-rivâye).
+* Selefîlerin ilk imamı Ahmed b. Hanbel, ikinci imamı İbn Teymiyye'dir; İbn Teymiyye re'y ile hareketi şirk sayar ve "selefî cihet"i Kitap ve sünnete dönüş olarak tanımlar.
+* Muhammed b. Abdülvehhâb tevhîd-i amelî anlayışıyla Peygamber devrinde olmayanı bid'at sayar; Osmanlı'ya karşı ayaklanmayı vacip görür, İbn Suud ile ittifak kurar.
+
+## Selefîlerin Kur'an'ı Anlama Biçimi
+¶ Kur'an'ı anlamaya yönelik yaklaşımların kronolojik açıdan ilki **"selefî", "geleneksel", "literal" veya "lafzî"** okuma biçimidir. Mütekellimîn yönteminde **mantukun delaleti**, fukaha ekolünde ise **nassın ibaresi** ile lafzî yorum kastedilmiştir. Selefîlerin Kur'ân'ı anlama biçimleri maddeler halinde şöyledir:
+### 1. Literal okuma esastır
+: Literal okuma = Kur'an'ın zahirî veya lafzî (tek tek lafızlarından anlaşılan ilk) anlamının öne çıkarılmasıdır. Literal anlam, tarihselci İslâm modernistlerinin talep ettiği değişikliklere imkân tanımaz.
+¶ Bu okumaya eş anlamlı başka isimler de verilebilir:
+| İsim | Sebebi
+| Geleneksel / klasik okuma | Süregelen bir geleneğin devamı olması
+| Lafzî okuma | Âyetlerin tek tek lafızlarını öncelikle dikkate alması
+| Evrensel / evrenselci / mutlak okuma | Kur'an hükümlerinin kıyamete kadar geçerliliğini vurgulaması
+| Pozitif / nesnel okuma | Okuyucunun yorumunu (öznellik) değil metnin zahirî yapısını (nesnellik) dikkate alması
+| Atomcu / parçacı okuma | Âyetlerin genel bağlamdan bağımsız anlamlara sahip olduklarını çağrıştırması
+| Naklî / selefî okuma | İlk üç neslin (selef) nakle ve zahire itibar etmesi
+| Zahirî okuma | Öz veya gizli/amaçsal anlama değil zahirî anlama itibar etmesi
+| Lügavî okuma | Kelimelerin lügavî anlamlarına önem vermesi
+| Teolojik / metafizik okuma | Tüm âyetleri zaman, mekân ve insanüstü statüde görmesi
+### 2. Nassın zahirine tutunmak
+¶ **İtikada dair naslarda:** Mesela Allah'a nispet edilen **yed, vech, arş** gibi sıfatlar beşerî vasıflara benzemez ve bunların keyfiyetleri tartışılmaz.
+!! **Selef** ile **Selefiyye** aynı değildir. Selef'e göre müteşâbih âyet ve sıfatlara karşı yaklaşım; susmak, bunların zahirinden Allah'ı tenzih etmek, **tefvîz** etmektir. Selef, âyetlere insanı ve insan uzuvlarını çağrıştıracak zahirî bir anlam vermekten şiddetle kaçınmıştır. **Selefiyye** ise tefvîz yöntemini terk ederek, Selef'in tam tersine müteşâbihâtı **zahirî manada** almıştır. Selefiyye'nin bu yaklaşımı onu Selef'ten uzaklaştırmış, **tecsîm ve teşbîhe** düşürmüştür; müteşâbih sıfatları zahirî manada alması katı zahirîliğe kapı aralamıştır.
+: Tefvîz = Müteşâbih âyet ve sıfatlar karşısında susmak, onların zahirinden Allah'ı tenzih edip anlamını Allah'a bırakmak; Selef'in yöntemi.
+¶ **Hukuka dair naslarda:** Mesela hırsızlığa el kesme cezasını ve mirasta kadına (erkeğe oranla) yarım pay verilmesini öngören âyetlerde zahirî (görünen ilk) veya literal (harfi harfine) anlamın dikkate alınması gerekir. Buna göre değişime uyum sağlamak amacıyla veya çağı Kur'an'a değil de Kur'an'ı çağa uydurmak amacıyla el kesme cezası hapis cezası olarak, kadına mirasta yarım pay da eşit pay olarak yorumlanmamalıdır.
+¶ Literal okumayı Kur'an ahkâmının (mesela hırsıza el kesme cezasının) uygulanması açısından ele aldığımızda şu iki ihtimalden biri gerçekleşmiş olmalıdır:
+- Ya İslam hukukunun uygulanabildiği bir **İslam devleti** hâkim olmalıdır; buna göre laiklik veya laik sistemlerden bir şekilde kurtulmak gerekecektir.
+- Ya da **Hayrettin Karaman**'ın da dediği üzere laik sistem, kendi içinde her inancın gerektirdiği hayat tarzlarına imkân tanıyacak **tampon mekanizmalar** oluşturmalıdır.
+¶ Üçüncü bir yol yok gibidir. Zira hırsızlığa verilen el kesme cezası hakkında açık-lafzî nass bulunan bir meseledir ve bu cezanın örfî bir uygulama olarak görülmesi, zaman ve mekâna göre başka örfî cezalarla değiştirilmesi mümkün değildir. Eğer üçüncü bir yoldan söz edilecekse bu sefer devreye geleneksel veya literal okumanın karşısında yer alan **modernist; aklî veya kültürel okuma** biçimi girecektir.
+### 3. Kur'an'ın ne demek istediğine değil, lafzen ne dediğine bakılmalıdır
+### 4. Nasları aklî tahlile tutmamak
+¶ Allah, inanılması gereken hükümleri vahiyle bildirdiği gibi onları ispat ve takviye edecek aklî istidlâllere de yine naslarda işaret etmiştir. Dolayısıyla bunları anlama çabası dışında başka deliller aramaya ihtiyaç yoktur. Bu sebeple deliller arasında aklî–naklî ayrımına gitmek ve dinî bir çerçeveye sahip bulunmayan aklî bir istidlâl alanı oluşturmak kabul edilemez. Apaçık aklî delillerle sağlam nakil arasında uyumsuzluk söz konusu edilemez.
+### 5. Kıssalar otantiktir
+¶ Kur'an'daki kıssalar **otantiktir** (gerçeğe dayanan, gerçek olan, aslına uygun, doğru, özgün). Böyle olmadığını söylemek Kur'an'a bir tür iftira anlamı taşır.
+### 6. Tefsirde meşru olan yöntem rivayetle tefsirdir
+¶ **İbn Teymiyye**'ye göre en güzel tefsir yöntemi; Kur'ân'ı **Kur'ân'la**, sonra **Sünnet'le**, sonra **sahabe kavilleriyle** ve sonra da şayet icma ettilerse **tâbiîn sözleriyle** tefsir etmektir. Tefsirde asıl olan, nakil/rivayet ile dile dayalı zahirî manadır; ancak buradaki zahirden maksat **Selef'in örfündeki zahirdir.**
+>> Kur'an'ın Kur'an'la tefsiri
+>> Sünnet'le tefsir
+>> Sahabe kavilleriyle tefsir
+>> Tâbiîn sözleriyle tefsir (icma ettilerse)
+¶ Salt re'ye dayalı tefsir kesinlikle **haramdır.** Üstelik re'ye dayalı bir faaliyet tefsir değil, aslında düpedüz bid'at olan ve aynı zamanda tahriften pek farkı bulunmayan **te'vîldir.** Selefiyye, mücerred re'y ile tefsirin haram olduğuna dair görüşünü şu iki hadise dayandırmaktadır:
+- "Kim Kur'ân hakkında **ilimsiz** (bir bilgiye dayanmadan) bir söz söylerse, cehennemdeki yerine hazırlansın."
+- "Kim Allah'ın kitabı hakkında kendi **re'yi** ile bir söz söylerse, isabet etse bile hata etmiş olur."
+¶ Selefiyye'ye göre hadiste geçen **"ilim"den kasıt hadistir.**
+!! Selefiyye'nin tefsiri sınırladığı rivayetlerin sayısı oldukça azdır. Bu az sayıdaki rivayetler çerçevesinde yapılmış bir tefsir faaliyetinin, Kur'ân'ın doğru anlaşılmasından ve insanların ihtiyacını karşılamaktan uzak kalacağı aşikârdır.
+¶ Selefiyye, ehl-i re'yin "Ey akıl/basiret sahipleri, ibret alınız!" âyetinde bulunan **"i'tibâr"** kelimesini "hakkında nass bulunmayan konularda kıyas ve re'y ile amel etmektir" şeklinde tefsir edip buna **Muâz hadisini** delil kılarak "hakkında nass bulunmayan konularda sahabenin re'y ile içtihadda bulunduklarına" dair görüşüne karşı çıkmış, bunun aksini savunmuştur. Selefiyye kendi görüşüne **Hz. Ömer**'in şu sözünü delil kılmıştır: "Dîniniz konusunda re'yden sakınınız. Ancak Hz. Peygamber'in re'yi isabetli olur; çünkü ona re'y yaptıran Allah Teâlâ'dır. Bizim re'yimiz ise zan ve zorlamadan ibarettir."
+! Gerçek şu ki **ashap, Kur'ân'ı re'y ve içtihad ile tefsir etmiştir** ve bu, birçok delil ile sabittir.
+### 7. Kur'ân'da mecaz yoktur
+¶ **İbn Teymiyye**; Kur'ân'da mecaz olmadığını ve mecazın ancak dilde söz konusu olabileceğini savunmaktadır. Ona göre Kur'ân'da mecazın varlığını savunanlar, yani kelâm ve re'y ehli olan Mu'tezile, Eş'arî ve diğerleri yanlış yoldadırlar. Hakikat ve mecaz kavramı müteahhirînin kelâmında/ıstılahında hicrî IV/X. asırda ortaya çıkmıştır.
+* Selefî okumanın ilkeleri: literal okuma esastır; nassın zahirine tutunmak; lafzen ne dendiğine bakmak; nasları aklî tahlile tutmamak; kıssalar otantiktir; tefsir rivayetle yapılır; Kur'an'da mecaz yoktur.
+* Selef müteşâbihlerde tefvîz yapmış, zahirî anlam vermekten kaçınmıştır; Selefiyye müteşâbihleri zahirî manada alarak tecsîm ve teşbîhe düşmüştür.
+* İbn Teymiyye'ye göre tefsir sırası: Kur'an → Sünnet → sahabe kavli → (icma ettilerse) tâbiîn; salt re'ye dayalı tefsir haramdır, bid'at olan te'vildir.
+* Selefiyye re'y ile tefsiri iki hadise dayanarak haram sayar ve hadisteki "ilm"i hadis olarak anlar; oysa ashap Kur'an'ı re'y ve içtihadla tefsir etmiştir.
+* İbn Teymiyye'ye göre Kur'an'da mecaz yoktur; hakikat–mecaz ayrımı hicrî IV/X. asırda ortaya çıkmıştır.
+
+## Literal Okumanın Doğurduğu Problemler
+¶ Literal okuma/yorumun şu sorunların doğmasına zemin hazırladığı görülmektedir:
+1. Nasların amacıyla örtüşmeyen **sınırlayıcı ve daraltıcı** yorumlara,
+2. Naslarda gözetilen **temel mana ve maksatların** göz ardı edilmesine,
+3. Naslardaki bazı ifadelere olağanüstü önem atfedilerek **lafızcılık** boyutunda hüküm ve değerlendirmelerde bulunmaya,
+4. **Şekilci ve statik** bir din anlayışının doğmasına,
+5. Naslara **parçacı ve tikel** bir anlayışla yaklaşılmasına,
+6. Nassı anlamaya ve yorumlamaya çalışan insanın **yorum aktivitesinin kısıtlanmasına**,
+7. Nassın anlamının **mutlaklaştırılmasına**,
+8. İslam toplumunda ve düşünce tarihinde **aşırı uçların**, akımların ve hareketlerin doğmasına yol açması.
+! Nitekim günümüz Selefî hareketlerinde bu tür eğilim ve tutumları görmek mümkündür.
+* Literal okumanın problemleri: daraltıcı yorumlar, maksatların göz ardı edilmesi, lafızcılık, şekilci ve statik din anlayışı, parçacılık, yorumun kısıtlanması, anlamın mutlaklaştırılması, aşırı uçların doğması.

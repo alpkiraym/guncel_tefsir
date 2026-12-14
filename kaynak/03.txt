@@ -1,0 +1,142 @@
+# Tefsirde Semantik Metod
+> Semantiğin tarifi, hedefi ve Kur'an semantiği; kavramın tarihî gelişimi; semantik analizin yapılışı ve dikkat edilecekler; esas mana–izâfî mana; kelime ve cümle semantiği; semantiğin hermenötik ve Garîbü'l-Kur'an ile farkı; "kavm" kavramının semantik analizi.
+
+## Semantik Kavramı
+: Semantik = Anlambilimi demektir. Dilin anlam yönünü inceleyen dilbilim dalıdır. Bir dildeki veya metindeki anahtar kelimelerin, tarihsel süreçte kazandığı ya da kaybettiği çeşitli anlam dereceleri açısından yapılan analizinden ibarettir.
+### Semantiğin hedefi
+¶ Metnin en küçük öğesi olan **kelime ve cümlelerden** hareketle, metnin bütünlüğünü daima korumak suretiyle **doğru anlamları** bulmayı hedefler. Bu yönüyle **objektiftir.**
+### Kur'an semantiği
+: Kur'an semantiği = Kur'an kelime ve kavramlarının zaman içinde uğradığı anlam değişikliklerini ya da kazandığı yeni manaları etüt etmektir; Kur'an dili ve düşüncesinin temel anahtar kavramları üzerinde anlam açısından yapılan bir tahlildir.
+* Semantik anlambilimidir; anahtar kelimelerin tarihsel süreçte kazandığı ya da kaybettiği anlam derecelerini analiz eder.
+* Semantik kelime ve cümleden hareketle, metnin bütünlüğünü koruyarak doğru anlamı bulmayı hedefler; bu yönüyle objektiftir.
+
+## Semantik Kavramının Tarihî Gelişimi
+### Kurucusu
+¶ Alman dilcisi **H. Reisig** semantiğin kurucusudur. Daha sonra gelen Fransız **Michel Bréal** onu sağlamlaştırmıştır; **1883**'te yazdığı bir makalede semantik kelimesini terim manasıyla kullanan ilk kişidir.
+### Türkiye'ye girişi
+¶ **Toshihiko İzutsu**'nun bu alanda yazdığı eserlerinin Türkçeye çevrilmesinden sonra ülkemizdeki tefsir alanında yapılan çalışmalarda ilgi duyulmaya başlanmıştır. **İsmail Yakıt, Mehmet Soysaldı** vb. bu alanda çalışmalar yapmıştır.
+### İslam tarihinde
+- **Hicrî ilk asırlara** dayanır.
+- **Hz. Ömer**, cahiliye şiirinin Arapların divanı olması sebebiyle öğrenilmesini teşvik etmiştir.
+- **Abdullah b. Abbas**, Kur'ân'ı Arap diliyle tefsir etmeye çalışan ilk kişidir.
+- **Hz. Ali**'nin katkılarıyla kurulan nahiv ilmi, sarf-iştikak, belâgat ilimleri dinî nasları anlamaya yarayan lügavî ilimlerdir. İlk asırlarda tedvin edilmişlerdir.
+- **Garîbü'l-Kur'ân, Kelimâtü'l-Kur'ân, Elfâzü'l-Kur'ân, Ezdâdü'l-Kur'ân** gibi sözlük türü çalışmalar, ilk dönemlerden itibaren Kur'ân-ı Kerîm'i anlamaya yönelik semantik nitelikli çalışmaların yapıldığını göstermektedir.
+| Kişi | Katkısı
+| H. Reisig | Semantiğin kurucusu (Alman)
+| Michel Bréal | Sağlamlaştırdı; 1883'te terimi ilk kullandı (Fransız)
+| Toshihiko İzutsu | Eserlerinin çevirisiyle Türkiye'de ilgi başladı
+| İsmail Yakıt · Mehmet Soysaldı | Türkiye'de semantik çalışmalar
+| Hz. Ömer | Cahiliye şiirinin öğrenilmesini teşvik etti
+| Abdullah b. Abbas | Kur'an'ı Arap diliyle tefsir eden ilk kişi
+* Semantiğin kurucusu Alman H. Reisig'dir; Fransız Michel Bréal 1883'te terimi ilk kez terim manasıyla kullandı.
+* Türkiye'de ilgi Toshihiko İzutsu'nun eserlerinin çevirisiyle başladı; İsmail Yakıt ve Mehmet Soysaldı çalıştı.
+* İslam tarihinde kökler: Hz. Ömer'in cahiliye şiirini teşviki, İbn Abbas'ın lügavî tefsiri, Hz. Ali'nin katkısıyla kurulan nahiv; Garîbü'l-Kur'ân, Ezdâdü'l-Kur'ân gibi eserler.
+
+## Semantik Analiz Nedir ve Nasıl Yapılır?
+- Kelimelere, üzerinde ittifak edilen manalar vererek cümlenin manasının doğruluğunu ifade etmek,
+- Anlamın **köküne** inmeye çalışmak,
+- Kök anlamından hareketle tarih boyunca kazandığı anlamların analizini yapmak; bu anlamların ve türevlerin içinde kök mananın olup olmadığına bakmak,
+- Tarihî süreç içerisinde ne gibi **daralmalara ve gelişmelere** uğradığını tespit etmek,
+- Hangi **anlam grupları** içinde yer aldığını belirlemektir.
+### Semantik analizde dikkat edilecekler
+- Anlamı tespit edilecek kelimenin, mümkün olduğunca **ilk dönem kaynaklarına** inilerek taranması gerekir.
+- Muğlak bir kelimenin manasını açıklığa kavuşturmanın en iyi yolu: **bir araya getirme, kıyaslama**; benzeyen, karşıt ve tekabül eden bütün kelimeleri birbirleri ile olan ilişkileri içinde **nizama sokmaktır.**
+- **Siyak (konteks)**a müracaat etmek önemlidir.
+- Bir dilin bazı kelimeleri arasındaki herhangi kalıplaşmış anlam ilişkilerine **"semantik alan"** denir. Semantik analizde bu bağı ve alanı tespit etmek önemlidir.
+: Semantik alan = Bir dilin bazı kelimeleri arasındaki kalıplaşmış anlam ilişkileri.
+@ وَمَنْ أَظْلَمُ مِمَّنِ افْتَرَى عَلَى اللَّهِ كَذِبًا أَوْ كَذَّبَ بِآيَاتِهِ إِنَّهُ لَا يُفْلِحُ الظَّالِمُونَ | Bu âyetteki «ظلم – افترى – كذب» kelimeleri böyle bir alan oluşturur. "Allah'a karşı yalan uyduran ya da O'nun âyetlerini yalanlayandan daha zalim kim olabilir? Şüphesiz zalimler kurtuluşa eremez." (En'âm 6/21)
+* Semantik analiz: kök anlama inmek, tarih boyunca kazanılan anlamları ve türevlerde kök mananın bulunup bulunmadığını incelemek, daralma ve gelişmeleri, anlam gruplarını tespit etmek.
+* Dikkat edilecekler: ilk dönem kaynaklarını taramak, benzer–karşıt kelimelerle kıyaslamak, siyaka başvurmak, semantik alanı tespit etmek (ör. ظلم – افترى – كذب).
+
+## Esas Mana ve İzâfî Mana
+: Esas mana = Kelimenin her zaman taşıdığı, hangi sisteme girerse girsin, toplum tarafından aynı kelime olarak bilindiği sürece yitirmediği manadır.
+: İzâfî mana = Kelimenin kökünden gelmeyen fakat içinde bulunduğu münasebet sisteminden doğan manadır.
+~ «عقل» kelimesinin esas manası "devenin kösteği, bağlamak"tır; izâfî manası ise düşünmek, anlamaktır.
+| | Esas mana | İzâfî mana
+| Kaynağı | Kelimenin kendisi | İçinde bulunduğu münasebet sistemi
+| Sürekliliği | Her sistemde korunur | Sisteme göre doğar
+| «عقل» örneği | Devenin kösteği, bağlamak | Düşünmek, anlamak
+* Esas mana kelimenin her sistemde koruduğu anlam, izâfî mana içinde bulunduğu münasebet sisteminden doğan anlamdır (عقل: köstek → düşünmek).
+
+## Kelime Semantiği
+: Anlam değişmesi = Bir kelimenin anlattığı kavramdan az ya da çok uzaklaşması; onunla uzak-yakın ilgisi bulunan ya da hiç ilgisi bulunmayan yeni bir kavramı yansıtır duruma gelmesidir.
+¶ Anlam değişmesinin çeşitleri şunlardır:
+1. **Anlam daralması:** Bir kelimenin daha önce anlattığı nesnelerin bir türünü anlatır hale gelmesidir. **Ezan, salât, rükû, sücûd, savm** gibi kavramlar anlam daralmasına uğramıştır; çünkü bu kelimeler Kur'an ve Sünnet ile birlikte yeni anlamlar kazanmışlardır.
+2. **Anlam genişlemesi:** Bir varlığın bir türünü veya bir bölümünü gösteren kelimelerin zamanla o varlığın bütününe delalet eder hale gelmesidir. Misal: **«منافق»** kelimesi önceleri **tarla faresi** için kullanılırken Kur'an'la birlikte iman ile küfür arasında gel-gitler yaşayanlar için de kullanılmıştır.
+3. **Anlam kayması:** Bir kelimenin daha önce yansıttığı anlamdan tamamen ayrı bir anlama delalet eder hale gelmesidir. Misal: **«ملك»** kelimesi önceleri tanrısallık atfedilen bir kelime iken, Kur'an'la birlikte tanrısallığı olmayan, devamlı itaat halinde olan, yaratılmış nurani varlıklara isim olmuştur.
+4. **Çok anlamlılık (el-vücûh):** Bir kelimenin farklı anlamlara gelmesi demektir. Meselâ **«آية»** kelimesi; alamet, belirti, mucize, topluluk, şahıs ve sûrenin en küçük öğesi olan Kur'ân âyeti anlamlarına gelir.
+5. **Eş anlamlılık (en-nezâir):** Anlamı aynı olan kelimelere denir. Fakat bu kelimeler hiçbir zaman birbirlerinin yerini tamamen tutmazlar. Misal: **«قِسْط – قِسْطَاس – عَدْل»** kelimeleri böyledir.
+: Anlam daralması = Bir kelimenin daha önce anlattığı nesnelerin bir türünü anlatır hale gelmesi (ezan, salât, rükû, sücûd, savm).
+: Anlam genişlemesi = Bir varlığın bir türünü veya bölümünü gösteren kelimenin zamanla o varlığın bütününe delalet eder hale gelmesi («منافق»).
+: Anlam kayması = Bir kelimenin daha önce yansıttığı anlamdan tamamen ayrı bir anlama delalet eder hale gelmesi («ملك»).
+: el-Vücûh = Çok anlamlılık; bir kelimenin farklı anlamlara gelmesi («آية»).
+: en-Nezâir = Eş anlamlılık; anlamı aynı olan, fakat birbirinin yerini tamamen tutmayan kelimeler (قسط – قسطاس – عدل).
+| Anlam değişmesi | Örnek | Değişim
+| Daralma | Salât, savm, rükû, sücûd, ezan | Genel anlamdan dinî terime
+| Genişleme | «منافق» | Tarla faresi → iman ile küfür arasında gidip gelen
+| Kayma | «ملك» | Tanrısallık atfedilen → itaatkâr nurani varlık
+| Vücûh | «آية» | Alamet, mucize, topluluk, şahıs, âyet
+| Nezâir | قسط · قسطاس · عدل | Eş anlamlı, ama birbirinin yerini tam tutmaz
+* Anlam değişmesinin çeşitleri: daralma (salât, savm), genişleme (منافق: tarla faresi), kayma (ملك), çok anlamlılık/vücûh (آية), eş anlamlılık/nezâir (قسط, عدل).
+
+## Cümle ve Bağlam Semantiği
+: Cümle semantiği = Bir dil içerisinde anlaşmamızı sağlayan cümlelerin anlam açısından incelenmesidir.
+¶ Cümleler her ne kadar tek başlarına bir anlam ifade ediyorlarsa da **kontekse göre farklılık** arz eder. Çünkü bir cümle; içinde yer aldığı metne, yazanla okuyan arasındaki ilişkilere, içinde bulunulan duruma, ruhsal niteliklere ve niyetlere göre değişik anlamlar yansıtır.
+¶ Herhangi bir cümle söylendiği bağlama göre farklı anlamlara gelebilir. Doğru anlamın tespiti için **siyak–sibak** dikkate alınmalıdır.
+@ وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى | "İnsan için ancak çalıştığının karşılığı vardır." (Necm 53/39)
+~ Bu âyet genellikle çalışmanın öneminden bahsedilirken zikredilir. Oysa **Kâdî Beyzâvî** başta olmak üzere **Kurtubî, Âlûsî** ve **Elmalılı**'nın tefsirlerinde dünyadaki çalışmayla ilintilendirilmemiş, hatta Elmalılı bunu eleştirmiştir. Çünkü dünyada herkes çalıştığının karşılığını mutlaka alacaktır diye bir hüküm yoktur; toprağa düşen her tohumun yeşermemesi bunun en canlı örneğidir. Âyet sibak–siyakı ile birlikte düşünüldüğünde, kişinin bu dünyada yaptıklarının karşılığını **ahirette** mutlaka göreceğini ifade ettiği anlaşılmaktadır.
+* Cümle anlamı kontekse göre değişir; doğru anlam için siyak–sibak dikkate alınır.
+* Necm 53/39 genelde dünyevi çalışmaya yorulur; Beyzâvî, Kurtubî, Âlûsî ve Elmalılı ise siyak–sibakla âhiretteki karşılık olarak anlar.
+
+## Semantik ile Hermenötik ve Garîbü'l-Kur'an Arasındaki Farklar
+### Semantik metot ile hermenötik metot
+1. **Hedef:** Semantik, kelimelerin ve cümlelerin anlam analizini yaparak doğru anlamı tespit etmeyi kendine hedef edinmiştir. Hermenötiğin malzemesi ise kelimelerden ziyade herhangi bir metnin yorumlanmasıdır.
+2. **Tarafsızlık:** Semantik **objektif ve bilimseldir**, hermenötik ise **subjektiftir.**
+### Semantik ile Garîbü'l-Kur'an ilmi
+¶ Aralarındaki tek benzerlik her ikisinin de **kelimeleri konu almasıdır.** Farkları:
+1. Terminolojileri, kullandıkları usul ve yöntem açısından farklıdırlar.
+2. Garîbü'l-Kur'ân sadece **yabancı (garîb) kelimeleri** incelerken, semantik **bütün anahtar kelimeleri** ele alır.
+3. Garîbü'l-Kur'ân'da yabancı bir kelimenin diğer lehçedeki karşılığı tespit edildiğinde mesele halledilmiş olur. Semantikte ise kelimenin hangi kelime grubuna girdiği, esas ve izâfî manaları, odak kelime ve kök mananın tespit edilmesi, anlam kayması, daralması, gelişmesi, iyileşmesi, kötüleşmesi vb. hususlar ele alınır.
+| | Semantik | Hermenötik | Garîbü'l-Kur'an
+| Konusu | Kelime ve cümle | Metnin bütünü | Yabancı (garîb) kelimeler
+| Niteliği | Objektif, bilimsel | Subjektif | Karşılık bulunca biter
+* Semantik kelime ve cümleyle, hermenötik metnin yorumuyla ilgilenir; semantik objektif, hermenötik subjektiftir.
+* Garîbü'l-Kur'an yalnız garîb kelimeleri inceler ve karşılık bulununca biter; semantik bütün anahtar kelimeleri, esas–izâfî mana, odak kelime ve anlam değişmeleriyle ele alır.
+
+## Semantik Metodun Kur'an'ın Doğru Anlaşılmasına Katkısı
+¶ Semantik metod sayesinde Kur'ân'ın doğru anlaşılmasındaki temel prensipler:
+1. Kelimelerin anlamlarını analiz eder; etimolojik kökten itibaren tarih boyunca kazandığı müştakların anlamlarının analizini verir.
+2. **Siyak** çerçevesinde kelimelere mana verir.
+3. Kur'ân'a **peşin fikirle yaklaşmayı önler**; Kur'ân dilinin gerçek felsefesini ortaya koyar.
+4. Âyetler, Kur'ân'ın götürmek istediği düşünce sisteminin atmosferi altında incelenir.
+5. Kur'ân âyetleri arasında bir **anlam zinciri** kurmak kolaylaşır; bir âyet tercümesiyle diğer bir başka âyetin tercümesi birbiriyle çelişmez.
+6. **Kavram kargaşasını önler**, yanlış anlamaya sebebiyet verecek unsurları ortadan kaldırır.
+7. Kelimelerin, Kur'ân'ın indiği dönem Arapçasındaki anlamlarını analiz eder.
+* Semantiğin katkıları: kökten itibaren anlam analizi, siyaka göre mana, peşin fikri önleme, âyetler arası anlam zinciri, kavram kargaşasını önleme, nüzul dönemi Arapçasındaki anlamı tespit.
+
+## Kavm Kavramının Semantik Analizi
+¶ **«قوم»** kelimesinin kökü **«قام»**dır. Bu kelimenin:
+- **Odak kelimesi veya kök manası:** Dimdik vaziyette, doğru bir şekilde ayakta durmaktır.
+- **Esas anlam:** Ayakta durmak, ayağa kalkmak, dik durmaktır.
+- **Yan anlam:** Doğru, dosdoğru olmak, bir işte devam ve sebat, dengeli olmak, doğrultmak.
+### Kökün kristalleştiği kelimeler
+| Kelime | Anlamı
+| «قَامَ» | Ayakta durmak, yas tutmak
+| «قُوَام» | Koyunlarda görülen bir hastalık; acı ve ağrıdan dolayı oturup yatamayan hayvanı ayakta durdurur
+| «قَوْمَة» | Namazda iki rekât arasında ayakta durmak
+| «قِوَام» | Bir şeyin ayakta durmasını sağlayan direk, nizam
+| «قِيَام» | Bir evin geçiminde kullanılan, o evin ve içinde yaşayanların ayakta kalmasını sağlayan her şey
+| «أَقَامَ» | Bir şeyi yerden kaldırarak ayakta durur vaziyete getirmek
+| «قِيَامَة» | Allah'a hesap vermek üzere insanların kabirlerinden kalkarak ayakta durdukları duruşma günü
+| «قَيِّم» | Kâinatı yöneten ve ayakta tutan
+### «قوم» kelimesi
+¶ Kadınlar olmaksızın (sadece) erkekler; hem erkek hem kadınlar topluluğu; aralarında münasebet olup heyet teşkil eden insanlar; insan topluluğu; küçük ümmet veya büyük bir ümmetin bir şubesi; bir peygamberin gönderildiği cemaat, mesela **Nûh'un kavmi, Lût'un kavmi** gibi.
+¶ **İsm-i cem'**dir; müzekker ve müennes olarak gelebilir, çünkü müfredi yoktur. Kavm kelimesinin erkeklere has bir kelime olmasının sebebi, kadınlar üzerine yönetici olmalarından dolayıdır. Rivayet, dirayet ve lügavî tefsirlerde bu kelime ism-i cem' olduğundan dolayı her ne kadar erkeklere has bir kelime olsa da "kadınların" da dahil olduğu, **tağlîb** nedeniyle "erkekler"in tercih edilerek "kavm" diye isimlendirildiği ifade edilir.
+### Semantik bağ
+¶ «قام» kökünün bütün türevleri, semantik olarak tespit edilen esas anlamı yansıtmaktadır; bunu "kavm" kelimesinde de görmek mümkündür. Ancak sözlük ve tefsirlerde «قام» ile «قوم» kelimesi arasında **"semantik bağı" aksettiren bir yoruma rastlanamamıştır.** Bu bağ şöyle ifade edilebilir:
+: Kavm = Uymaları gereken kurallara devamlı olarak uygun hareket etmek şartıyla, yıkılmadan, hayatta ve ayakta kalabilen insan topluluğu.
+! Toplumların hayatta ve ayakta kalabilmeleri için gerekli şart; toplumda **sulh ve sükûnu bozmamak, bozgunculuk yapmamaktır.**
+* «قوم» kelimesinin kökü «قام»dır; kök manası dimdik, doğru şekilde ayakta durmaktır.
+* Kökün türevleri: قيامة (hesap için ayakta durulan gün), قيّم (kâinatı ayakta tutan), قومة (namazda iki rekât arası ayakta durma), قِوام (direk, nizam).
+* Kavm ism-i cem'dir, müfredi yoktur; erkeklere has olsa da tağlîb yoluyla kadınları da kapsar.
+* Semantik bağ: kavm, kurallara uygun hareket ettikçe yıkılmadan ayakta kalabilen topluluktur; şartı sulh ve sükûnu bozmamaktır.

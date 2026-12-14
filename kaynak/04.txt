@@ -1,0 +1,60 @@
+# Tefsirde Hermenötik Metod
+> Hermenötiğin (yorum bilim) tarifi, tarihi ve hedefi; te'vilin anlamı ve tefsir ile te'vil arasındaki farklar; hermenötiğin Kur'an tefsirine uygulanabilirliği.
+
+## Hermenötik ve Anlamı
+: Hermenötik = Yorum bilim. Lügatte bildirme, tercüme etme, açıklama, yorumlama. Grekçe "hermeneuein" fiilinden ya da Grek mitolojisindeki Hermes sözcüğünden türemiştir.
+¶ **Hermes**, tanrıların mesajlarını insanlara olduğu gibi değil de **kendi yorum ya da açıklamalarını da katarak** aktarıyordu. Hermes'in yapmış olduğu bu faaliyet sebebiyle söz konusu ilme hermenötik adı verilmiş, Türkçeye de **"yorum bilim"** olarak geçmiştir.
+### Istılahta
+- **Özel anlamda:** Kitâb-ı Mukaddes'in manevi hakikatini bulup yorumlamakla ilgili Hıristiyan teolojisinde bir disiplindir.
+- **Genel anlamda:** İnsan fiil, söz, ürün ve kurumlarının önemini anlama ve yorumlama teorisine verilen isimdir.
+* Hermenötik (yorum bilim), tanrıların mesajını kendi yorumunu katarak aktaran Hermes'ten adını alır.
+* Özel anlamda Kitâb-ı Mukaddes'in manevi hakikatini yorumlayan Hıristiyan teolojisi disiplini; genel anlamda insan fiil, söz, ürün ve kurumlarını anlama ve yorumlama teorisidir.
+
+## Hermenötiğin Tarihi
+¶ İzlerine ilk çağlarda rastlanan bu yöntem Batı'da **XVII. asırdaki aydınlanma düşüncesiyle** birlikte yoğun olarak gündeme gelmiştir.
+¶ Hermenötikle ilgilenenlerden **Schleiermacher**'in ifadesine göre: "Bir metin önce **bir bütün halinde** anlaşılmalı, daha sonra kelime ve cümlelerin **tikel anlamlarına** geçilmelidir; doğru anlam ancak böyle elde edilir."
+* Hermenötik Batı'da XVII. asır aydınlanma düşüncesiyle yoğun olarak gündeme geldi.
+* Schleiermacher: Metin önce bütün halinde, sonra kelime ve cümlelerin tikel anlamlarıyla anlaşılmalıdır.
+
+## Hermenötiğin Hedefi
+¶ Yorum ve yorumlama ile ilgilenir. Malzemesi **kelimelerden ziyade herhangi bir metnin yorumlanmasıdır.** Metni bir bütün halinde ele alır ve o metnin yazıldığı zamanı ve o metnin yazarının yaşadığı **ruh halini** anlamaya çalışır.
+¶ **Dilthey**'e göre: "Herhangi bir eseri, o eseri meydana getirenden **daha iyi anlamaktır.**" Bu yönüyle **subjektif** bir metottur. Çünkü eser belli bir dünya görüşü çerçevesinde şekillendiği için yorumlayıcı, yazarın düşünce gidişinin dışına çıkmalıdır. Yazar, eserini meydana getirirken döneminin dünya görüşünün tesiri altındadır; ama bunu fark etmez, sadece eseriyle ilgilenir. Eseri doğru anlamak isteyen yorumcu ise eserin ortaya çıkışını sağlayan sebepleri ve yazarın durumunu incelemek zorundadır.
+!! Ancak Dilthey'in bu görüşü kutsal metinlere uygulanamaz. Zira **Tanrı bir yazar değildir.**
+| İsim | Görüşü
+| Schleiermacher | Metin önce bütün, sonra tikel anlamlarıyla anlaşılmalıdır
+| Dilthey | Eseri, meydana getirenden daha iyi anlamak (subjektif)
+* Hermenötiğin malzemesi kelimeden çok metnin yorumudur; metnin yazıldığı zamanı ve yazarın ruh halini anlamaya çalışır.
+* Dilthey: Eseri meydana getirenden daha iyi anlamak; bu yüzden subjektif bir metottur ve kutsal metne uygulanamaz, çünkü Tanrı bir yazar değildir.
+
+## Te'vil ve Anlamı
+: Te'vil = Sözlükte «أَوْل» geri dönmek, rücû etmek demektir; «تأويل» ise döndürmek, sözü iyice inceleyip varacağı manaya yormak, açıklamak, beyan etmek demektir. Istılahta naslarda geçen bir lafzı, bir delile dayanarak muhtemel olduğu manalardan birine rücû ettirmektir.
+¶ Bu kelime Kur'ân'da **kelamın te'vili**, **rüya ve ahlâmın te'vili** anlamlarında kullanılmaktadır.
+### Tefsir ile te'vil arasındaki farklar
+1. Tefsir metinden **doğrudan doğruya ve açıkça** anlaşılan, te'vil ise metinden **işaret yoluyla** anlaşılabilen manayı açıklamaktır.
+2. Tefsir Hz. Peygamber'den nakledilen **rivayetlere**, te'vil ise **dil kurallarına ve aklî bilgilere** dayanılarak metni açıklamaktır.
+3. Tefsir âyetleri **parçalara ayırıp** anlaşılır duruma gelmesini sağlamak, te'vil ise onların içerdiği **genel anlama nihaî bir açıklama** getirmektir.
+4. Tefsir ilâhî olan ve olmayan **bütün metinlerin** açıklanması, te'vil sadece **ilâhî kitapların** yorumlanması anlamına gelir.
+| | Tefsir | Te'vil
+| Anlam | Metinden doğrudan, açıkça anlaşılan | Metinden işaret yoluyla anlaşılan
+| Dayanak | Hz. Peygamber'den nakledilen rivayetler | Dil kuralları ve aklî bilgiler
+| Yöntem | Âyetleri parçalara ayırıp açmak | Genel anlama nihaî açıklama getirmek
+| Kapsam | İlâhî olan ve olmayan bütün metinler | Sadece ilâhî kitaplar
+* Te'vil «أول» (geri dönmek) kökündendir; terim olarak lafzı bir delile dayanarak muhtemel manalarından birine rücû ettirmektir.
+* Tefsir açık anlamı, rivayete dayanarak, parça parça açıklar ve her metin için kullanılır; te'vil işaret yoluyla anlaşılanı, dil ve akla dayanarak, genel anlamıyla açıklar ve yalnız ilâhî kitaplar için kullanılır.
+
+## Hermenötiğin Tefsire Uygulanabilirliği
+¶ İlk bakışta hermenötikle tefsir arasında bir müşabehetten söz edilebilir. Zira tefsir genel anlamda Kur'ân-ı Kerîm, hermenötik de Kitâb-ı Mukaddes âyetleriyle ilgili yorum faaliyetini üstlenmiştir.
+### Hermenötik metodun iki temel özelliği
+1. Herhangi bir metni iyi anlamak için okuyucunun **kendisini metin yazarının yerine koymasıdır.** Bu anlayışa göre kendisini metin yazarının yerine koyan kimse, sanki "ben bu metni yazsaydım, faraza bu sözle şunu kastederdim" diyerek metnin otantik niyetini, iç uyumunu kurmaya ve anlam boşluklarını gidermeye çalışacak, böylece metnin anlamını, önemini ve değerini anlamış olacaktır.
+2. **Dilthey**'in "hermenötik, bir yazarı onun kendi kendisini anladığından daha iyi anlamaktır" şeklindeki düşüncesidir.
+!! Böyle bir anlayışı Kur'an tefsiri için söz konusu edemeyiz. Çünkü **Kur'an insan ürünü değildir.** Ayrıca ne bir müfessirin kendisini Allah'ın yerine koyması ne de Kur'ân'ı O'ndan daha iyi anladığını iddia etmesi İslâmî anlayışa uygun değildir.
+### Hermenötik neden Kitâb-ı Mukaddes'e uygulanabilir?
+¶ Hermenötik Kitâb-ı Mukaddes metinlerinde uygulanabilir, çünkü **muharreftir.** Nitekim hermenötik, Batı'da kutsal metnin "akıl dışılığını" ve bunun sonucu olarak da "bilimle olan uyuşmazlığını" bertaraf etmeye yönelik bir **tarihselcilik anlayışının ürünüdür.** Fakat Kur'an'da ne akıl dışılık, ne tahrif, ne de bilimle uyuşmazlık söz konusudur.
+¶ Hermenötik metodun Kur'ân'da uygulanabilmesi için Kur'ân'ın muharref bir kitap olması ve vahiy konusunda Müslümanların Hıristiyanlar gibi düşünmesi lazımdır. Nitekim Hıristiyanlar vahyi hiçbir zaman Tanrı'nın sözleri olarak görmezler; yanılma ihtimali bulunan, tarihlerinin, dillerinin, toplumsal kültürlerinin tüm boyutlarını yansıtan bir metin olarak okunur.
+### Tefsir usulü ve hermenötik
+¶ İslam bilginleri tefsiri, Kur'an'ın inişinin ardından oldukça erken sayılacak dönemden itibaren ele alarak sağlıklı bir zemine oturtmaya çalışmışlardır. Bunun için öncelikle **filolojik tefsir** bağlamından hareket etmişler; sarf-nahiv, belâgat gibi araçlar yanında **"Ulûmü'l-Kur'ân"** literatürünü de yardımcı bir unsur olarak kullanmışlardır. Bunlara dirayet tefsirinin olmazsa olmazlarından sayılan **aklî tasavvur metodunu** da eklemiş, Kur'ân'ın anlaşılmasında **"Tefsir usûlü"** disiplini ayakları yere basan bir disiplin haline gelmiştir.
+¶ Bu durumda hermenötik, Müslümanların geliştirdiği "Tefsir usûlü" ilmiyle hiçbir zaman boy ölçüşemez. Bu bakımdan tefsir usûlü ile hermenötik arasında **sadece te'vil (yorum) bağlamında** bir ilişki vardır.
+! Hermenötik metodu şayet **metnin anlamını anlama çabası** olarak kabul edecek olursak, bu manada Kur'an'ı yorumlarken istifade etmemiz imkân dahilindedir.
+* Hermenötiğin iki temel özelliği: okuyucunun kendini yazarın yerine koyması ve (Dilthey) yazarı kendi kendini anladığından daha iyi anlamak; Kur'an insan ürünü olmadığı için bunlar tefsire uygulanamaz.
+* Hermenötik, muharref Kitâb-ı Mukaddes'in akıl dışılığını ve bilimle uyuşmazlığını gidermek için doğmuş tarihselci bir üründür; Kur'an'da ne tahrif ne akıl dışılık ne bilimle çelişki vardır.
+* Tefsir usulü ile hermenötik arasında yalnız te'vil bağlamında ilişki vardır; hermenötik metnin anlamını anlama çabası olarak alınırsa istifade edilebilir.

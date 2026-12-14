@@ -1,0 +1,27 @@
+# Tefsirde Semantik Metod · Özet
+## Semantik Nedir?
+¶ Semantik, dildeki kelimelerin anlamlarını, bu anlamların zaman içinde geçirdiği değişimleri, kullanım alanlarını ve bağlamlarını inceleyen dilbilim dalıdır. Kur'an tefsirinde semantik, âyetlerde geçen kelime ve kavramların doğru ve derinlikli şekilde anlaşılması için kullanılır.
+## Semantik Analizin Amacı
+- Kelimenin kök anlamını tespit etmek
+- Bu anlamın tarihsel süreçte nasıl evrildiğini görmek
+- Doğru anlamı siyak (öncesi) ve sibak (sonrası) bağlamla tespit etmek
+- Kur'an'ın bütüncül mantığını anlamak
+- Yanlış anlamaları ve kişisel yorumları engellemek
+## Semantik Analiz Nasıl Yapılır?
+>> Kelimenin köküne inilir (etimolojik çözümleme)
+>> Geçmiş anlam kullanımları incelenir
+>> Sözlükler, rivayet tefsirleri, Arap dili kaynakları kullanılır
+>> Kelimenin kontekste (bağlamda) ne anlama geldiğine bakılır
+>> Anlam değişim türleri belirlenir
+## Semantik ile Tefsir Arasındaki İlişki
+- Rivayet ve dirayet tefsirlerinin doğru yapılabilmesi için semantik analiz gereklidir.
+- Anlam derinliği ve âyetlerin iç yapısının anlaşılması semantik sayesinde mümkündür.
+- Kur'an'ın kelimeleri sadece Arapçayı değil, Arap toplumunun kültürel arka planını da yansıtır.
+## Semantik Yöntemle Kur'an Tefsirine Örnekler
+~ **"Halife" kelimesi (Bakara 2/30):** "Halife yaratacağım" değil, "halife tayin edeceğim" anlamı bağlamda daha uygundur.
+~ **Kevser sûresindeki kelimeler:** Kevser hayr-ı kesîr anlamına gelir; bu da nübüvvet, Kur'an, havz gibi anlamları kapsar.
+## Semantiğin Faydaları
+- Kur'an'ın dünya görüşü daha iyi anlaşılır.
+- Kelime kargaşası ve yanlış anlamlar ortadan kalkar.
+- Âyetler arası bağlantılar kurulur.
+- Peşin hükümler yerine bağlama dayalı anlayış geliştirilir.

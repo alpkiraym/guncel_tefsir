@@ -1,0 +1,105 @@
+# Şîa'nın Kur'an ve Tefsir Anlayışı
+> İmâmet merkezli Şîî düşüncenin Kur'an'a yaklaşımı: Ahbârî–Usûlî ayrımı ve Şîî tefsirin dönemleri; tahrif iddiası ve onu reddeden Şîî âlimler; Kur'an'ın cem'i, Ali ve Fâtıma mushafları; mübhemât, zâhir–bâtın, muhkem–müteşâbih, kıraatler, yedi harf, esbâb-ı nüzûl ve nesh konularında Şîa'nın görüşleri.
+
+## Giriş: İmâmet ve Şîî Düşünce
+¶ Şîa, Kerbelâ'dan sonra **imâmet** anlayışı etrafında şekillenmiş bir mezheptir. **İsmet, mehdîlik, ric'at, bedâ ve takiyye** gibi inançlar imâmet merkezli olarak gelişmiştir. Şîa denince bugün ağırlıklı olarak **İmâmiyye** (İsnâaşeriyye) kastedilir.
+¶ Şîa'nın Kur'an anlayışı, **siyasi görüşlerinin gölgesinde** kalmıştır: Önce kendi siyasi düşüncelerine göre inanç esasları oluşturulmuş, ardından bu esaslara göre Kur'an açıklanmaya çalışılmıştır.
+### Ahbârîlik ve Usûlîlik
+: Ahbârîlik = İmâmiyye içinde dinin temel kaynağını imamların sözleri (ahbâr) sayan, içtihada kapalı yaklaşım. Kurucusu Muhammed Emîn el-Esterâbâdî (ö. 1033/1624) kabul edilir.
+: Usûlîlik = Gaybet döneminden (260/873) sonra belirginleşen; Kitap, sünnet, icma ve aklı kaynak kabul edip içtihad yapan İmâmî yaklaşım.
+### Şîî tefsirin dönemleri
+>> İlk dönem: rivayet ağırlıklı tefsir
+>> Hicrî V. asırdan itibaren: dirayet öne çıkar (Tûsî, Tabersî)
+>> Hicrî XI. asırdan sonra: Ahbârîlikle birlikte yeniden rivayet ağırlığı
+| | Ahbârîlik | Usûlîlik
+| Temel kaynak | İmamların haberleri | Kitap, sünnet, icma, akıl
+| İçtihad | Kapalı | Açık
+| Öncü | Muhammed Emîn el-Esterâbâdî (ö. 1033/1624) | Gaybet (260/873) sonrası âlimler
+* Şîa'da ismet, mehdîlik, ric'at, bedâ ve takiyye inançları imâmet merkezlidir; Kur'an anlayışı siyasi görüşlerin gölgesinde kalmıştır.
+* Ahbârîlik (öncüsü Esterâbâdî, ö. 1033/1624) imamların haberlerini esas alır; Usûlîlik Kitap, sünnet, icma ve aklı kaynak sayıp içtihad yapar.
+* Şîî tefsir: önce rivayet, V. asırdan itibaren dirayet, XI. asırdan sonra yeniden rivayet ağırlıklıdır.
+
+## Kur'an'ın Tahrifi Meselesi
+### Tahrifi kabul edenler
+¶ Şîa içinde bir grup, imâmetin Kur'an'da açıkça yer almamasını **mevcut metnin değiştirildiği** iddiasıyla açıklamıştır. Bu iddiaya göre Kur'an'ın aslı çok daha uzundu (17.000 âyet olduğu ileri sürülür); **Velâyet** ve **Nûreyn** gibi bazı sûreler ile Ehl-i Beyt'e dair ifadeler metinden çıkarılmıştır.
+¶ Bu rivayetlerin yer aldığı başlıca kaynaklar arasında **Küleynî'nin el-Kâfî**'si, **Ali b. İbrâhim el-Kummî'nin tefsiri** ve **Ayyâşî'nin tefsiri** sayılır.
+~ İddia edilen değişikliklere örnekler: Âl-i İmrân 3/110'daki «أُمَّة» kelimesinin aslında «أَئِمَّة» (imamlar) olduğu; Nisâ 4/166 ve Mâide 5/67'den "Ali hakkında" ifadesinin çıkarıldığı ileri sürülür. Benzer iddialar Bakara 2/143, Âl-i İmrân 3/33, Nisâ 4/47 ve 168, Şuarâ 26/227, Ahzâb 33/71, Kâf 50/24 ve Nebe' 78/40 için de yapılır.
+!! Bu rivayetlerin çoğunda **Ebû Bekir, Ömer ve Osman** aleyhine yorumlar bulunur; iddiaların asıl kaynağı imâmet ve velâyet tartışmalarıdır.
+### Tahrifi reddeden Şîî âlimler
+¶ Şîa'nın büyük çoğunluğu, özellikle sonraki dönem âlimleri, tahrif iddiasını reddeder:
+| Âlim | Görüşü
+| Şeyh Sadûk (ö. 381/991) | Mevcut Kur'an 114 sûredir; fazlalık da eksiklik de yoktur
+| Tûsî (ö. 460/1068) | Fazlalık iddiası bâtıl, eksiklik iddiası merduttur
+| Tabersî (ö. 548/1153) | Fazlalık olmadığında icma vardır
+| Feyz el-Kâşânî (ö. 1091/1679) | Tahrif kabul edilirse Kur'an'a güven kalmaz
+| Muhammed Cevâd el-Belâğî | Elimizdeki Kur'an asıl Kur'an'dır
+| Tabâtabâî | Mevcut Kur'an değişmemiştir
+¶ Ayrıca **Hz. Ali**'nin halifeliği döneminde mushafta bir değişiklik yapmadığı ve Hz. Osman'ın yaptığı işi kendisinin de aynen yapacağını söylediği aktarılır.
+* Şîa'da bir grup imâmetin Kur'an'da açıkça bulunmamasını tahrif iddiasıyla açıklamıştır (17.000 âyet, Velâyet ve Nûreyn sûreleri); dayanakları Küleynî, Kummî ve Ayyâşî'deki rivayetlerdir.
+* Örnek iddia: Âl-i İmrân 3/110'daki «أمة»nın «أئمة» olduğu; Nisâ 4/166 ve Mâide 5/67'den "Ali hakkında" ifadesinin çıkarıldığı.
+* Tahrifi reddeden Şîî âlimler: Şeyh Sadûk, Tûsî, Tabersî, Feyz el-Kâşânî, Belâğî, Tabâtabâî; Hz. Ali de halifeliğinde mushafı değiştirmemiştir.
+
+## Kur'an'ın Cem'i ve Mushaflar
+¶ Şîî müfessirlerin bir kısmı Kur'an'ın **Hz. Peygamber hayattayken**, bir kısmı ise **vefatından sonra** toplandığını savunur.
+- İmam Bâkır'a nispet edilen bir rivayette, Kur'an'ı indiği gibi topladığını söyleyenin yalancı olduğu, bunu yalnız **Ali ve ondan sonraki imamların** yaptığı söylenir. Kummî de Kıyâme 75/17'deki cem' ve kıraati Ehl-i Beyt'in görevi olarak yorumlar.
+- **Tabersî**, İbn Mes'ûd ve Übey b. Ka'b gibi sahabîlerin hatimlerine dayanarak Kur'an'ın Peygamber döneminde toplandığını savunur; çağdaş âlimlerden **Hû'î** ve **Nâsır Mekârim Şîrâzî** de bu görüştedir (Şîrâzî, Fâtiha'nın "Fâtihatü'l-kitâb" diye anılmasını delil gösterir).
+- **Tabâtabâî** iki cem'den söz eder: Peygamber döneminde hurma dalı, kemik, deri gibi malzemeler üzerine yazılması ve Hz. Osman dönemindeki cem'.
+### Mushaf-ı Ali ve Mushaf-ı Fâtıma
+: Mushaf-ı Ali = Rivayete göre Hz. Ali'nin Peygamber'in vefatı sırasında toplayıp sarı bir beze sararak mühürlediği mushaf; Mehdî zuhur edince ortaya çıkacağına inanılır ve mevcut metinden farklı olduğu iddia edilir.
+: Mushaf-ı Fâtıma = Küleynî ve başka kaynaklarda geçen rivayetlere göre Hz. Fâtıma'ya ait olduğu, mevcut mushafın üç katı büyüklükte bulunduğu iddia edilen mushaf.
+* Şîa'da Kur'an'ın cem'i konusunda iki görüş vardır: Peygamber hayattayken (Tabersî, Hû'î, Mekârim Şîrâzî) ve vefatından sonra (Ali ve imamlar tarafından); Tabâtabâî iki cem' kabul eder.
+* Mushaf-ı Ali mühürlü saklanmış, Mehdî ile ortaya çıkacağı inanılan mushaf; Mushaf-ı Fâtıma mevcut mushafın üç katı olduğu iddia edilen mushaftır.
+
+## Mübhemâtü'l-Kur'an
+¶ Kur'an'da kimin, nerenin, ne zamanın kastedildiği açıkça belirtilmeyen (**mübhem**) ifadeler, Şîa tarafından siyasi görüşleri destekleyecek şekilde yorumlanmıştır. Bu yönteme **manevi tahrif** denebilir.
+| Âyet | Şîî yorum (Kummî ve Ayyâşî'de)
+| Fâtiha 1/6-7 · sırât-ı müstakîm | Mü'minlerin emîri Ali ve imamlar
+| Fâtiha 1/7 · gazaba uğrayanlar | Nâsıbîler (Ali'ye düşmanlık edenler)
+| Bakara 2/124 · zalimler | İlk üç halife
+| Nûr 24/35 · mişkât · misbâh | Fâtıma · Hasan ve Hüseyin
+| Rahmân 55/19-22 · iki deniz | Ali ve Fâtıma
+!! Genel eğilim: Mübhem ifadelerin **övücü** olanları imamlara, **yerici** olanları ise Ebû Bekir, Ömer ve Osman'a yorumlanmıştır.
+* Şîa mübhem ifadeleri siyasi görüşlerine göre doldurmuştur (manevi tahrif): sırât-ı müstakîm = Ali ve imamlar, zalimler = ilk üç halife, iki deniz = Ali ve Fâtıma.
+
+## Zâhir ve Bâtın
+¶ Şîa'ya göre her âyetin bir **zâhiri** bir de **bâtını** vardır ve asıl önemli olan bâtın anlamdır. **Bâtın anlamı yalnızca imamlar bilir.** Bu anlayış "Nâzil olan her âyetin bir zâhiri ve bir bâtını vardır" rivayetine dayandırılır.
+!! Tasavvufta bâtın anlam **işârî yorum** olarak görülür ve zâhirle çelişmemesine dikkat edilir; Şîa'da ise zâhir mana çoğu zaman bütünüyle bir kenara bırakılır.
+¶ Bâtınî tefsir anlayışı **İsmâiliyye** ile kurumsallaşmış, İmâmiyye de bu yöntemden etkilenmiştir. Hz. Ali'nin Peygamber'den öğrendiklerini deri üzerine yazdığı ve yalnız imamların çözebileceği **el-Cefr** ve **el-Câmia** adlı iki eser bıraktığına da inanılır. Âl-i İmrân 3/7'deki **"ilimde derinleşenler"** imamlar olarak yorumlanır.
+! Yalnızca lafız ve bâtına dayanan bu yaklaşım, nüzul sebebi ve siyak–sibak gibi unsurları göz ardı eder.
+* Şîa'ya göre her âyetin zâhiri ve bâtını vardır; asıl olan bâtındır ve onu yalnız imamlar bilir; "ilimde derinleşenler" imamlardır.
+* Tasavvufun işârî yorumu zâhirle çelişmemeye dikkat ederken Şîa zâhiri bir kenara bırakır; bâtınî tefsir İsmâiliyye ile kurumsallaşmıştır (el-Cefr ve el-Câmia).
+
+## Muhkem ve Müteşâbih
+¶ Siyasi mezhepler (Hâricîler, Şîa, Mu'tezile), muhkem ve müteşâbihi anlamın açıklığına göre değil, **mezhep görüşüne uygunluğa** göre belirlemiştir; Şîa da bu yolu izlemiştir.
+¶ İmam Bâkır'a nispet edilen rivayette muhkeme iman edilip amel edildiği, müteşâbihe iman edilip amel edilmediği söylenir. Başka bir rivayette müteşâbih, **"bilmeyen kimse için karışık olan"** diye tanımlanır. Bu tanım imâmet düşüncesini yansıtır: Müteşâbih imamlar için değil, öteki insanlar için kapalıdır. Âl-i İmrân 3/7'deki "te'vil" Kur'an'ın tamamı, "ilimde derinleşenler" de imamlar olarak anlaşılınca **müteşâbih alanı bütün Kur'an'a yayılmış** olur.
+* Şîa'da müteşâbih "bilmeyen için karışık olan"dır; imamlar için kapalı değildir. Te'vil bütün Kur'an'a, "ilimde derinleşenler" imamlara yorumlanınca müteşâbih alanı bütün Kur'an'a yayılır.
+
+## Kıraatler ve Yedi Harf
+¶ Şîa'ya göre **kıraatler mütevâtir değildir**; kurrânın içtihadı ve haber-i vâhid ürünüdür. Kur'an'ın mütevâtir olması kıraatlerin de mütevâtir olmasını gerektirmez. Bununla birlikte **Tûsî** (et-Tıbyân) ve **Tabersî** (Mecmau'l-beyân), okunan kıraatlerle amel edileceği konusunda icma bulunduğunu belirtir.
+¶ Şîa **yedi harf** rivayetlerini kabul etmez. İmam Bâkır'a nispet edilen rivayette Kur'an'ın **tek bir kaynaktan ve tek harf üzere** indiği, ihtilafların râvilerden kaynaklandığı söylenir; İmam Câfer'e nispet edilen bir rivayette yedi harf iddiası "Allah düşmanlarının yalanı" diye nitelenir.
+* Şîa'ya göre kıraatler mütevâtir değil, kurrânın içtihadıdır; Tûsî ve Tabersî okunan kıraatlerle amel konusunda icma olduğunu söyler.
+* Şîa yedi harf rivayetlerini reddeder: Kur'an tek harf üzere inmiş, ihtilaflar râvilerden doğmuştur.
+
+## Esbâb-ı Nüzûl
+¶ Şîa nüzul sebeplerinde de siyasi tavrını sürdürmüştür. Sebebin âyetten önce gerçekleşmesi gerekirken, Şîî kaynaklarda bazen **Peygamber'in vefatından sonraki olaylar** âyetlerin nüzul sebebi olarak gösterilmiştir.
+| Âyet | Şîî kaynaklardaki nüzul sebebi
+| Nûr 24/11-20 (İfk) | Hz. Âişe'ye atılan iftira yerine Âişe'nin Mâriye'ye iftira attığı ileri sürülür
+| Tevbe 9/12 | Cemel ashâbı hakkında indiği söylenir
+| İbrâhîm 14/28 | Ümeyyeoğulları hakkında indiği iddia edilir
+| Ahzâb 33/53 | Talha hakkında indiği iddia edilir
+!! Bu tür rivayetler, Kur'an'ı tahrif etmeye benzer bir yöntemdir.
+* Şîî kaynaklarda Peygamber'in vefatından sonraki olaylar nüzul sebebi gösterilmiştir: Tevbe 9/12 Cemel ashâbı, İbrâhîm 14/28 Ümeyyeoğulları; İfk âyetleri ise Âişe'nin Mâriye'ye iftirası diye yorumlanır.
+
+## Nâsih ve Mensûh
+¶ Şîa **neshi kabul eder.** Hz. Ali'nin nâsih ve mensûhu bilmeyen bir kadıya "Hem helak oldun hem helak ettin" dediği aktarılır.
+¶ **Tûsî** (et-Tıbyân) neshin üç şeklini sayar:
+1. Lafzı sabit kalıp hükmü neshedilen,
+2. Lafzı neshedilip hükmü baki kalan,
+3. Hem lafzı hem hükmü neshedilen.
+~ Bakara 2/106'daki nesh âyeti de imâmet açısından yorumlanmıştır: Allah bir imamı öldürürse onun soyundan benzerini veya daha hayırlısını getirir.
+* Şîa neshi kabul eder; Tûsî'ye göre nesh üç şekildedir: hükmü mensuh lafzı sabit, lafzı mensuh hükmü baki, ikisi birden mensuh.
+
+## Değerlendirme
+¶ Şîa'nın Kur'an anlayışında **keyfîlik** hâkimdir: Kur'an imâmet ve velâyet görüşlerini doğrulamak için kullanılmış, Peygamber'den rivayet olmadan tefsir yapılmaması ilkesi çiğnenmiştir. Zâhir–bâtın ayrımı ve bâtının yalnız imamlarca bilinmesi, Kur'an'ı imamların yorumuna bağımlı kılmıştır.
+!! Bu yaklaşımda Kur'an'ın bütünlüğü ve konu birliği gözetilmemiş; **"Kur'an bize ne söylüyor?"** sorusunun yerini **"Biz Kur'an'a ne söyletebiliriz?"** sorusu almıştır. Mezhebî tartışmaların Kur'an yorumunu belirlemesi tefrikaya yol açmıştır.
+* Şîa'nın Kur'an anlayışında keyfîlik hâkimdir; "Kur'an bize ne söylüyor?" yerine "Biz Kur'an'a ne söyletebiliriz?" anlayışı benimsenmiştir.

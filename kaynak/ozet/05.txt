@@ -1,0 +1,28 @@
+# Selefîlerin Kur'an Okuma Biçimi · Özet
+## Selefî Dönemler
+### Klasik erken dönem (Mütekaddimûn)
+¶ **Ahmed b. Hanbel (ö. 241):** Bu dönemin en öne çıkan ismidir. Hadise bağlılığıyla tanınır. Kur'an'ın yaratılmadığını savunmuştur. Ona göre bilgi sadece vahiy (Kur'an) ve sahih sünnetten alınabilir. Bu yaklaşım fıkhî görüşlerden çok selefin (ilk nesillerin) sözlerini ön plana çıkarır. Hadis taraftarlığını merkezî bir anlayış hâline getirerek etkisini artırmıştır.
+### Klasik müteahhirûn dönemi
+¶ **İbn Teymiyye:** Selefîliği sistemli hâle getirmiştir. Felsefî kelamla mücadele etmiş, içtihada kapıyı aralamıştır. Ancak Kur'an tefsirinde re'y (kişisel yorum) yerine rivayetleri esas almıştır.
+¶ **Muhammed b. Abdülvehhâb:** İbn Teymiyye'yi izlemiş ama daha katı olmuştur. Bid'atlara karşı tekfir yolunu sık kullanmıştır. Osmanlı hilafetini meşru görmeyip ona karşı savaşılmasını savunmuştur; bu yönüyle Arap milliyetçiliğine zemin hazırlamıştır.
+### Yeni / Çağdaş Selefiyye (Neo-Selefiyye)
+¶ **Cemâleddîn Efgânî, Muhammed Abduh, Reşîd Rızâ** gibi isimlerdir. Reformisttirler ama Selefî temelde Kur'an ve sünneti esas alırlar. Modernizme karşı gelenekselci bir duruş sergilerler.
+## Selefî Tefsir Anlayışı
+### Tefsirin güvenilirliği (asılsızlık) meselesi
+- Ahmed b. Hanbel'e göre tefsir, siyer ve melâhim (gelecek haberleri) konularında sahih isnadlar azdır; bu rivayetlerde güvenilirlik problemi vardır.
+- Ancak bu, tüm tefsiri reddettiği anlamına gelmez; sağlam senetli rivayetleri kabul eder.
+- Eleştirisi, hadislerdeki hassasiyetin tefsirde gösterilmemesi üzerinedir.
+### Tefsirde yöntem ve rivayetlerin değeri
+¶ İbn Teymiyye, en doğru tefsir yönteminin şu sıraya göre yapılması gerektiğini söyler:
+>> Kur'an'ı Kur'an'la açıklamak
+>> Sonra sünnet
+>> Ardından sahabe sözleri
+>> Varsa tâbiîn görüşleri
+¶ Buna göre ilk üç nesil ne söylediyse odur; fazlası bid'attir ve kabul edilmez.
+### Re'y (akıl yürütme) ile tefsir
+- Selefîlere göre tefsir tamamen rivayetlere dayanmalıdır.
+- Rivayet yoksa sadece lafzın açık anlamıyla yetinilir.
+- Re'y ile tefsir yapmak haramdır. İbn Teymiyye bunu iki hadise dayandırır: Kur'an hakkında ilimsiz konuşan cehenneme gider; re'y ile konuşan isabet etse bile hata eder.
+### Te'vil ve mecaz
+- **Te'vil:** Halef uleması tefsir anlamında kullanır; Selefîler buna karşı çıkar.
+- **Mecaz:** Selefîler Kur'an'da mecaz olmadığını savunur. İbn Teymiyye ve öğrencileri (İbn Kayyim, Şinkîtî) mecazı lügatte kabul eder, ama Kur'an'da reddederler. Mecazı kabul eden kelamcılar (Mu'tezile, Eş'arî) eleştirilir.

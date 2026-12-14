@@ -1,0 +1,25 @@
+{
+  "name": "Güncel Tefsir Problemleri · Giray Akademi",
+  "short_name": "Güncel Tefsir",
+  "description": "Tarihselcilik, Selefî ve Şiî okuma, kıssalar, Kur'ancılık",
+  "start_url": "/guncel_tefsir/",
+  "scope": "/guncel_tefsir/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1f5a45",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/guncel_tefsir/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/guncel_tefsir/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

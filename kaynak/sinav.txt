@@ -1,0 +1,142 @@
+# Soru–cevap çalışması. Sorular ünite metinlerinden kuruldu; cevaplar ünite metnindeki bilgilerdir.
+[Tarihselcilik ve Kur'an]
+? Tarihsellik ve tarihselcilik kavramlarını tanımlayınız; tarihselciliğin Batı'daki doğuşunu kısaca anlatınız.
+> 1: Tarihsellik ve Tarihselciliğin Tarifi
+> 1: Tarihselciliğin Tarihi
+= Tarihsellik: olay, olgu ve değerleri içinde doğdukları tarihten hareketle anlamaya çalışan düşünce akımı; mutlak, zaman ve mekân üstü olmamak.
+= Tarihselcilik: vahye ait metinlerin, içerdikleri değer ve hükümlerin de var oldukları zamana ve şartlara ait olduğu, sonraki zamanlar için geçerli olmayacağı varsayımıyla yorumlanması.
+= 17–19. yüzyıllar arasında Almanya'da doğdu; felsefî terim olarak ilk Hegel kullandı. Önce tarih, sonra felsefe, sonra din alanında kullanıldı.
+= Dinde önce tahrif edilmiş Hıristiyanlıkla ilgili araştırmalarda kullanıldı; sonra müsteşrikler (Montgomery Watt, Rudi Paret) önce hadislere, sonra Kur'an'a uyguladı.
+? İslam dünyasında ve Türkiye'de tarihselciliğin temsilcilerini yazınız.
+> 1: İslam'da Tarihselciliğin Tarihi
+= Dayandırıldığı ilk örnekler: Hz. Ömer'in bazı uygulamaları, Mu'tezile'nin halku'l-Kur'an görüşleri; Muhammed Abduh ve Seyyid Ahmed Han'da izleri.
+= Tarihselci yöneliş: Tâhâ Hüseyin ve Muhammed Halefullah başlattı; Fazlurrahman, Hasan Hanefî, Muhammed Arkoun, Nasr Hâmid Ebû Zeyd sürdürdü.
+= Türkiye: Ömer Özsoy, İlhami Güler, Mustafa Öztürk savunur; ilk kez 1995'te Halis Albayrak bir sempozyumda dile getirdi; Mehmet Paçacı önce savunup sonra döndü.
+? "Nüzul sebepleri Kur'an'ın tarihselliğini gösterir" iddiasına cevap veriniz.
+> 1: Nüzul Sebepleri ve Tarihsellik İlişkisi
+= Sebebe bağlı olmadan inen âyetler, sebebe bağlı inenlerden daha fazladır.
+= Sebepli âyetlerin çoğunda isim, yer ve zaman zikredilmez; bu evrenselliğe halel gelmemesi içindir.
+= Nüzul sebepleri âyeti inşa etmez, vahye mukârindir; yalnız muhatabın algısını ve hazır oluşunu etkiler. Âyet nüzulünden önce Levh-i Mahfûz'da mevcuttur (zıhar örneği).
+? Halku'l-Kur'an ile tarihsellik arasında kurulan bağı değerlendiriniz.
+> 1: Tarihsellik ve Halku'l-Kur'an
+= Mu'tezile Kur'an âyetlerinin tarihselliğini hiç iddia etmemiştir; sıfatları mahluk sayması, sıfatın mevsufla aynı ve ezelî olmadığını söyleyerek tevhidi korumak içindir.
+= Mu'tezile de Ehl-i Sünnet de Kur'an'ın emir ve yasaklarını her hâlükârda bağlayıcı kabul eder.
+[Tarihsellik ve Kur'an İlişkisi]
+? Miras paylarının eşitlenmesi gerektiği iddiasına verilen cevapları yazınız.
+> 2: Miras Payları
+= «يوصيكم» ve benzeri kullanımlar hiçbir dönemde tavsiye diye anlaşılmamıştır (Meryem 19/31: namaz ve zekât «أوصاني» ile).
+= «أوصى» fiili rahmetin yansımasıdır, muhatabı hükme ısındırır; sahabe müfessirleri âyeti tavsiye olarak tefsir etmemiştir.
+= Hisselerin ayrıntılı belirtilmesi ve «حدود الله» diye nitelenmesi değişemeyeceklerini gösterir.
+= Teabbüdîlik bazı âyetlere hasredilemez; Kur'an bütün hayatı kulluk sistemi olarak düzenler (Zâriyât 51/56).
+? Had cezalarının tarihsel olduğu iddiasına verilen cevapları yazınız.
+> 2: Had Cezaları
+= Mâide 5/38 muhkem ve açıktır; nisab, malın niteliği gibi ayrıntılar hadis ve içtihadla belirlenmiştir.
+= El kesmenin İslam'dan önce ve kadim şeriatlarda bulunması onu mahallîlikten çıkarır, evrensel kılar.
+= Suçun yaygınlığı cezayı hafifletir, arttırmaz; içki ve faiz gibi yaygın suçlar tedricen kaldırılmıştır.
+= «فاقطعوا»nın illeti «جزاء بما كسبا», onun illeti «نكالا من الله»dır; ceza Allah tarafından konmuştur.
+= «السارق» ism-i fâildir, tekrar şart değildir; nasta zikredilmeyen illet zannîdir ve kat'î cezayı değiştiremez.
+? Faizin yalnız kat kat olanının haram olduğu iddiasını cevaplayınız.
+> 2: Faiz
+= Kur'an'da "ribâ" geçer, manası fazlalıktır; faiz ile aynı anlamdadır.
+= Kur'an faizi dört aşamada ele alır; kat kat faiz üçüncü, sermayeye yapılan her ilave dördüncü aşamada yasaklanmıştır.
+= Dördüncü aşamada alacaklı yalnız ana sermayesini alır; yalnız kat kat faiz yasak olsaydı yüzdeyi makul seviyeye indirmesi istenirdi.
+= Allah'ın şeriatı hâkimdir, mahkûm değildir; faizsiz sistem de kendi kurumlarını geliştirecektir.
+[Semantik ve Hermenötik]
+? Semantik analiz nasıl yapılır ve nelere dikkat edilmelidir?
+> 3: Semantik Analiz Nedir ve Nasıl Yapılır?
+= Kelimenin köküne inilir; kök anlamdan hareketle tarih boyunca kazandığı anlamlar ve türevlerde kök mananın bulunup bulunmadığı incelenir; daralma ve gelişmeler, anlam grupları tespit edilir.
+= İlk dönem kaynakları taranır; benzer, karşıt ve tekabül eden kelimelerle kıyaslanır; siyaka başvurulur; semantik alan tespit edilir (ör. ظلم – افترى – كذب).
+? Kelimelerde anlam değişmesinin çeşitlerini örnekleriyle yazınız.
+> 3: Kelime Semantiği
+= Anlam daralması: salât, savm, rükû, sücûd, ezan.
+= Anlam genişlemesi: «منافق» (tarla faresi → iman ile küfür arasında gidip gelen).
+= Anlam kayması: «ملك» (tanrısallık atfedilen → itaatkâr nurani varlık).
+= Çok anlamlılık (vücûh): «آية»; eş anlamlılık (nezâir): قسط – قسطاس – عدل.
+? Semantik ile hermenötik ve Garîbü'l-Kur'an arasındaki farkları yazınız.
+> 3: Semantik ile Hermenötik ve Garîbü'l-Kur'an Arasındaki Farklar
+= Semantik kelime ve cümlenin anlam analizini yapar, objektif ve bilimseldir; hermenötik metnin yorumuyla ilgilenir, subjektiftir.
+= Garîbü'l-Kur'an yalnız garîb kelimeleri inceler, karşılığı bulununca mesele biter; semantik bütün anahtar kelimeleri, esas–izâfî manaları ve anlam değişmelerini inceler.
+? Tefsir ile te'vil arasındaki farkları yazınız.
+> 4: Te'vil ve Anlamı
+= Tefsir metinden açıkça anlaşılanı, te'vil işaret yoluyla anlaşılanı açıklar.
+= Tefsir rivayete, te'vil dil kuralları ve aklî bilgilere dayanır.
+= Tefsir âyetleri parçalara ayırıp açar, te'vil genel anlama nihaî açıklama getirir.
+= Tefsir bütün metinler için, te'vil yalnız ilâhî kitaplar için kullanılır.
+? Hermenötik Kur'an tefsirine uygulanabilir mi? Değerlendiriniz.
+> 4: Hermenötiğin Tefsire Uygulanabilirliği
+= Hermenötiğin iki temel özelliği (okuyucunun kendini yazarın yerine koyması ve Dilthey'in yazarı kendinden iyi anlama düşüncesi) Kur'an'a uygulanamaz; Kur'an insan ürünü değildir, müfessir kendini Allah'ın yerine koyamaz.
+= Hermenötik muharref Kitâb-ı Mukaddes'in akıl dışılığını ve bilimle uyuşmazlığını gidermek için doğmuş tarihselci bir üründür; Kur'an'da bunların hiçbiri yoktur.
+= Tefsir usulü ile hermenötik arasında yalnız te'vil bağlamında ilişki vardır; metnin anlamını anlama çabası olarak alınırsa istifade edilebilir.
+[Selefîlik ve Şîa]
+? Selefîlerin Kur'an'ı anlama biçimini maddeler hâlinde yazınız.
+> 5: Selefîlerin Kur'an'ı Anlama Biçimi
+= Literal okuma esastır; nassın zahirine tutunulur (itikadda yed, vech, arş; hukukta el kesme, mirasta yarım pay).
+= Kur'an'ın ne demek istediğine değil, lafzen ne dediğine bakılır; naslar aklî tahlile tutulmaz.
+= Kıssalar otantiktir; tefsirde meşru yöntem rivayetle tefsirdir (Kur'an – Sünnet – sahabe – tâbiîn); salt re'y ile tefsir haramdır.
+= İbn Teymiyye'ye göre Kur'an'da mecaz yoktur.
+? Literal okumanın doğurduğu problemleri yazınız.
+> 5: Literal Okumanın Doğurduğu Problemler
+= Nasların amacıyla örtüşmeyen daraltıcı yorumlar; temel mana ve maksatların göz ardı edilmesi; lafızcılık.
+= Şekilci ve statik din anlayışı; parçacı yaklaşım; yorum faaliyetinin kısıtlanması; anlamın mutlaklaştırılması; aşırı uçların doğması.
+? Şîa'nın tahrif meselesindeki görüşlerini değerlendiriniz.
+> 6: Kur'an'ın Tahrifi Meselesi
+= Bir grup, imâmetin Kur'an'da açıkça yer almamasını tahrifle açıklamış; Velâyet ve Nûreyn sûrelerinin çıkarıldığını, «أمة»nın «أئمة» olduğunu ileri sürmüştür. Bu rivayetler Küleynî, Kummî ve Ayyâşî'de geçer.
+= Şeyh Sadûk, Tûsî, Tabersî, Feyz el-Kâşânî, Belâğî ve Tabâtabâî gibi Şîî âlimler tahrifi reddeder; Hz. Ali de halifeliğinde mushafı değiştirmemiştir.
+? Şîa'nın zâhir–bâtın ve muhkem–müteşâbih anlayışını açıklayınız.
+> 6: Zâhir ve Bâtın
+> 6: Muhkem ve Müteşâbih
+= Her âyetin zâhiri ve bâtını vardır; asıl olan bâtındır ve onu yalnız imamlar bilir; "ilimde derinleşenler" imamlardır.
+= Tasavvufun işârî yorumu zâhirle çelişmemeye dikkat eder; Şîa ise zâhiri çoğu zaman bir kenara bırakır.
+= Müteşâbih "bilmeyen için karışık olan"dır; imamlar için kapalı değildir. Te'vil bütün Kur'an'a yorumlanınca müteşâbih alanı bütün Kur'an'a yayılır.
+[Kıssalar ve Makâsıdî Tefsir]
+? Kıssaların gerçek olmadığı iddiasının sebeplerini yazınız.
+> 7: Kıssaların Gerçek Olmadığı İddiası
+= İnkâr ve İslam düşmanlığı ("esâtîrü'l-evvelîn" ithamı); Kur'an'ı muharref kitaplar seviyesine indirme çabası.
+= Akıl ve beşer üstü hakikate düşmanlık; Batı'ya endeksli düşünce; geri kalış psikolojisi.
+= Kıssalarda zaman ve mekân yer almamasını anlayamamak; "kıssa" ve "mesel" kelimelerinin yanlış anlaşılması; kıssalara yalnız edebî sanat gözüyle bakmak.
+? Kıssa, nebe' ve mesel kavramlarını kıssaların gerçekliği açısından değerlendiriniz.
+> 7: Kıssa Kavramlarının Semantiği
+= Hikâye (gerçek ya da hayalî her anlatı) Kur'an'da kıssalar için kullanılmamıştır.
+= Kıssa ve nebe' kökleri itibarıyla yalandan uzak, ilim ifade eden önemli haberleri anlatır; Kur'an kıssaları mutlak gerçek olaylardır.
+= Mesel hakikatte vuku bulmayan, ibret amaçlı misaldir; kıssa ile ayrı üsluptur. Tahrîm 66/10-12'deki gibi bir kıssanın "mesel" diye anılması onu gerçek dışı yapmaz.
+? Kur'an'ın maksatları konusunda Râzî, Reşîd Rızâ ve İbn Âşûr'un görüşlerini yazınız.
+> 8: Kur'an'ın Küllî ve Cüz'î Maksatları
+= Râzî: ilâhiyyât, meâd, nübüvvet, kaza ve kader (4).
+= Reşîd Rızâ (Menâr): iman esasları ve nübüvvetin ıslahı, fıtrat–akıl–hürriyet dini, toplumsal–siyasi–ekonomik ıslah, harp nizamı, kadın hakları, köleliğin kaldırılması (10).
+= İbn Âşûr (et-Tahrîr ve't-tenvîr): inancın ıslahı, ahlakın tehzîbi, teşrî, ümmetin siyaseti, kıssalar, eğitim, öğüt–uyarı–müjde, i'caz (8).
+? Makâsıdî tefsirin tarihçesini ve değerini yazınız.
+> 8: Makâsıd Düşüncesinin Tarihçesi
+> 8: Meşruiyeti, Değeri ve Yöntemi
+= Sahabeden beri örtük olarak vardır; hicrî V. asırda Cüveynî ile terimleşti; Gazzâlî, İzz b. Abdisselâm, Karâfî, İbn Teymiyye, İbn Kayyim ve Şâtıbî ile gelişti; Şâtıbî sonrası durgunluk (istisna Şah Veliyyullah Dihlevî); modern dönemde Abduh, Reşîd Rızâ, İbn Âşûr.
+= Değeri: tahrifi ve işârî–bâtınî–keyfî yorumları önler, evrensel mesajı güncel sorunlara taşır, ihtilafı azaltır, öznelliği sınırlar.
+[Vahiy Tarihi, Kur'ancılık ve Bilimsel Tefsir]
+? Vahyin isnadı problemindeki görüşleri yazınız.
+> 9: Vahyin İsnadı Problemi
+= Allah'a isnad: lafız ve mana Allah'ındır; Kur'an kelâmullah ve mucizedir.
+= Cebrâil'e isnad: Süleyman Ateş'e göre lafzı Cebrâil şekillendirmiştir; Ehl-i Sünnet inancına aykırıdır.
+= Peygamber'e isnad: Fazlurrahman'a göre mana kalbe indi, lafız Peygamber'indir; oryantalistlere göre lafız ve mana Peygamber'indir.
+= Cevap: Kur'an'ın üslubu, Peygamber'in ümmîliği, gaybî haberler ve Kur'an'ın hadislerden farkı bu görüşleri reddeder.
+? Garânîk olayını ve bu konudaki görüşleri yazınız.
+> 9: Garânîk Olayı
+= Necm 53/19-20'den sonra şeytanın "şefaatleri umulur" sözünü araya soktuğu iddiasıdır.
+= Görüşler: yaşandı ve iptal edildi (Taberî); Peygamber uykuluydu (Râzî); şeytan sesini taklit etti (İbn Kesîr, Demirci); hiç yaşanmadı (Mâtürîdî, Kurtubî).
+= Rivayetler senet bakımından zayıftır ve Kur'an'ın korunmuşluğuna aykırıdır.
+? Kur'âncılık söyleminin ortaya çıkma sebeplerini yazınız.
+> 10: Kur'âncılık Söyleminin Ortaya Çıkma Sebepleri
+= Mevcut Kur'an algısının yanlış sayılması; dinin zamanla aslından uzaklaştığı anlayışı.
+= Geleneğin ihtilafa yol açtığı ve dini zorlaştırdığı düşüncesi; geri kalmışlığın Kur'an'dan uzaklaşmaya bağlanması.
+= Oryantalistlerin etkisi (Goldziher, Schacht).
+? Kur'an'ın tefsirinde sünnetin yerini açıklayınız.
+> 10: Kur'an'ın Tefsirinde Sünnetin Yeri
+> 10: Dinin Doğru Anlaşılmasında Sünnetin Rolü
+= Peygamber yalnız tebliğle değil açıklamakla da görevlidir (Nahl 16/44; Cuma 62/2).
+= Sünnet mücmeli tafsil, umumu tahsis, müşkili tavzih, mübhemi tebyin eder; garîb kelimeleri açıklar.
+= Salât-ı vustâ, seb'u'l-mesânî, namaz–zekât–haccın şekli ve hırsızlık nisabı ancak Peygamber'in beyanıyla anlaşılır.
+= Kur'an kendini açıklamaya tek başına yeter görüşü (aşırı Hâricîler, Ehlü'l-Kur'an) de, Fazlurrahman'ın "onda dokuzu tarihî şartlara bağlıdır" görüşü de aşırıdır.
+? Bilimsel tefsir konusundaki görüşleri ve Elmalılı'nın şartlarını yazınız.
+> 11: Bilimsel Tefsiri Savunanlar
+> 11: Bilimsel Tefsire Karşı Olanlar
+> 11: Şartlı Kabul Edenler
+= Savunanlar: Gazâlî (her ilmin özü Kur'an'dadır), Suyûtî (En'âm 6/38).
+= Karşı olanlar: Şâtıbî (ümmî topluma hitap); Zehebî (dil, belâgat, itikad açısından).
+= Şartlı kabul: Seyyid Kutub; Elmalılı'nın şartları: inanç konusu yapılmamalı, bilim Kur'an'a göre değerlendirilmeli, âyetin anlamı bilimle sınırlanmamalı.

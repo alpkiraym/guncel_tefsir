@@ -1,0 +1,523 @@
+# El ile hazırlanmış sorular. Biçim: ? ünite | soru / + doğru / - çeldirici / = açıklama
+? 1 | Tarihselcilik kavramını felsefî bir terim olarak ilk kullanan kişi kimdir?
++ Hegel
+- Dilthey
+- Schleiermacher
+- Michel Bréal
+= Tarihselcilik 17–19. yüzyıllar arasında Almanya'da doğmuştur; kavramı felsefî terim olarak ilk kullanan Hegel'dir.
+? 1 | Tarihselciliğin din alanındaki kullanımına ilişkin hangisi doğrudur?
++ Önce Hıristiyanlıkla ilgili araştırmalarda kullanıldı, sonra müsteşriklerce önce hadise, sonra Kur'an'a uygulandı
+- Önce Kur'an'a, sonra Kitâb-ı Mukaddes'e uygulandı
+- İlk kez 19. yüzyılda Mısır'da Kur'an araştırmalarında kullanıldı
+- Müsteşrikler onu yalnızca Kur'an'a uyguladı, hadise uygulamadı
+= Kavram önce tarih, sonra felsefe, sonra din alanında kullanıldı. Dinde önce Hıristiyanlık araştırmalarında kullanıldı, sonra Montgomery Watt ve Rudi Paret gibi müsteşrikler onu önce hadislere, sonra Kur'an'a uyguladı.
+? 1 | Türkiye'de tarihselcilik fikrini ilk defa 1995 yılında bir sempozyumda dile getiren kimdir?
++ Halis Albayrak
+- Mehmet Paçacı
+- İlhami Güler
+- Ömer Özsoy
+= Tarihselcilik 1980'lerde makaleler düzeyinde gündeme geldi; ilk defa 1995'te Halis Albayrak tarafından bir sempozyumda dile getirildi. Mehmet Paçacı önce savunmuş, sonra bu fikirden dönmüştür.
+? 1 | Aşağıdakilerden hangisi önce tarihsellik fikrini savunup sonra bundan döndüğünü eseriyle ilan etmiştir?
++ Mehmet Paçacı
+- Mustafa Öztürk
+- Ömer Özsoy
+- İlhami Güler
+= Ömer Özsoy, İlhami Güler ve Mustafa Öztürk tarihselliği hararetle savunur; Mehmet Paçacı ise ilk dönemde savunmuş, sonra dönmüş ve bunu eseriyle kamuoyuna duyurmuştur.
+? 1 | Nüzul sebepleri ile tarihsellik ilişkisine verilen cevaplardan hangisi yanlıştır?
++ Sebebe bağlı inen âyetler, sebepsiz inenlerden daha fazladır
+- Sebepli âyetlerin çoğunda isim, yer ve zaman zikredilmez
+- Nüzul sebepleri âyetleri inşa etmez, vahye mukârindir
+- Âyetler nüzulünden önce Levh-i Mahfûz'da mevcuttur
+= Cevaba göre soru veya sebebe bağlı olmadan inen âyetler, bir sebebe binaen inenlerden daha fazladır.
+? 1 | Zıhar örneği hangi görüşü desteklemek için verilir?
++ Nüzul sebebinin hükmü inşa etmediği, yalnızca beyanına mukârin kılındığı
+- Âyetlerin olaylar olmasaydı inmeyeceği
+- Mu'tezile'nin Kur'an'ın tarihselliğini savunduğu
+- Hükümlerin zamanla değişmesi gerektiği
+= Zıharın hükmü olaydan önce Allah'ın ezelî ilminde belirgindi; ilâhî takdir bu hükmün beyanına ilgili olayı mukârin kılmıştır.
+? 1 | Halku'l-Kur'an ile tarihsellik arasında bağ kuranlara verilen cevap hangisidir?
++ Mu'tezile âyetlerin tarihselliğini hiç iddia etmemiş, tevhidi korumak için sıfatları mahluk saymıştır
+- Mu'tezile Kur'an'ın emir ve yasaklarını bağlayıcı saymamıştır
+- Ehl-i Sünnet de Kur'an'ın mahluk olduğunu kabul eder
+- Halku'l-Kur'an görüşü Hz. Ömer'e dayanır
+= Mu'tezile'nin maksadı sıfatın mevsufla aynı olmadığını söyleyerek tevhidi korumaktı. Hem Mu'tezile hem Ehl-i Sünnet Kur'an'ın emir ve yasaklarını bağlayıcı kabul ediyordu.
+? 1 | Kur'an'ın Levh-i Mahfûz'da bulunduğunu bildiren âyetler hangileridir?
++ Burûc 85/21-22 ve Vâkıa 56/77-78
+- Hicr 15/9 ve Nahl 16/44
+- Bakara 2/2 ve İsrâ 17/9
+- Zâriyât 51/56 ve Meryem 19/31
+= "Bel huve Kur'ânün mecîd, fî levhin mahfûz" (Burûc 85/21-22) ve "İnnehû le Kur'ânün kerîm, fî kitâbin meknûn" (Vâkıa 56/77-78).
+? 2 | "İbadet ve ahlak âyetleri evrensel, sosyal hükümler tarihseldir" iddiasına verilen cevap hangisidir?
++ Kur'an'ın dili bütün âyetlerde aynıdır; ahlakî ve hukukî prensipleri ayıracak net bir kıstas yoktur
+- Sosyal hükümler zaten mensuhtur
+- İbadet âyetleri de tarihseldir
+- Bu ayrım sahabe tarafından yapılmıştır
+= Böyle bir ayrımın temelinde hevâya uymak ve Batı normlarını evrensel kabul edip Kur'an'ı onlara uydurmak vardır.
+? 2 | "Sünnet'in tarihselliği" iddiasına verilen cevabın özü nedir?
++ Sünnet'in tarihselliği, Kur'an'ın da tarihselliği anlamına gelir
+- Sünnet mana ile rivayet edildiği için tarihseldir
+- Sünnet'in yalnız ibadetle ilgili kısmı tarihseldir
+- Sünnet Kur'an düzeyinde korunmamıştır
+= Sünnet tarihsel sayılırsa, Peygamber'in Kur'an'ı açıklama görevini, onu örnek almayı ve ona itaati emreden âyetler de tarihsel sayılmış olur.
+? 2 | Kur'an'ın deve gibi indiği yörenin malzemesini kullanması tarihselliğe neden delil olamaz?
++ Bu âyetlerde mantuk değil mefhum önemlidir; hükme medar değil ibret alınacak âyetlerdir
+- Deve bütün dünyada bilinen bir hayvandır
+- Bu âyetler mensuhtur
+- Bu âyetler Medine döneminde inmiştir
+= Yöre malzemesinin kullanıldığı âyetler hüküm koymaz; mesajı ve ibreti esastır.
+? 2 | Köle azadını öngören âyetlerdeki «فمن لم يجد» ifadesi neyi anlatır?
++ Hem köle azat etme imkânı olmamayı hem de azat edecek köle bulamamayı
+- Yalnız maddi imkânsızlığı
+- Köleliğin kesin olarak yasaklandığını
+- Kefaretin ortadan kalktığını
+= Hükmün konusu olan köle bulunmayınca hüküm kendiliğinden kalkar; savaş esirliği gibi bir sebeple kölelik yeniden doğarsa hüküm yine işlevsel olur.
+? 2 | Miras âyetinin «يوصيكم الله» ile başlaması hakkında hangisi doğrudur?
++ «أوصى» tarihin hiçbir döneminde tavsiye diye anlaşılmamıştır; Meryem 19/31'de namaz ve zekât da bu fiille emredilir
+- Bu ifade payların tavsiye niteliğinde olduğunu gösterir
+- Sahabe müfessirleri bu âyeti tavsiye olarak tefsir etmiştir
+- «أمر» yerine «أوصى» gelmesi hükmün geçici olduğunu gösterir
+= «أوصى» fiili rahmetin yansımasıdır, muhatabı hükme ısındırır. Ayrıca paylar ayrıntılı belirtilmiş ve «حدود الله» diye nitelenmiştir.
+? 2 | Mâide 5/38'de «فاقطعوا أيديهما» hükmünün illeti olarak hangi ifade gösterilir?
++ «جزاء بما كسبا»
+- «نكالا من الله»
+- «والسارق والسارقة»
+- «والله عزيز حكيم»
+= Hükmün illeti «جزاء بما كسبا», onun illeti de «نكالا من الله»dır. «نكال» caydırıcı şiddetli ceza, «من الله» ise insanlara belirleme yetkisi bırakılmadığını gösterir.
+? 2 | "El kesme yalnız hırsızlığı âdet edinene uygulanır" iddiasına verilen cevap hangisidir?
++ «السارق» ism-i fâildir ve bu kipte tekrar şart değildir
+- Âyet mecazîdir
+- Hırsızlık İslam öncesinde de cezalandırılmazdı
+- Ceza yalnız göçebe toplumlar içindir
+= Arapçayı bizden daha iyi bilen sahabe ve tâbiîn de ism-i fâilde tekrar şartı aramamıştır.
+? 2 | Faiz hakkındaki tarihselci iddiaya verilen cevaplardan hangisi yanlıştır?
++ Kat kat faiz dördüncü aşamada yasaklanmıştır
+- Kur'an'da "faiz" değil "ribâ" geçer ve fazlalık demektir
+- Kur'an faizi içki gibi dört aşamada ele almıştır
+- Dördüncü aşamada alacaklı yalnız ana sermayesini alır
+= Kat kat faiz üçüncü aşamada, sermayeye yapılacak her ilave ise dördüncü aşamada yasaklanmıştır.
+? 2 | Faizle ilgili aşamalardan kaçı Mekke'de inmiştir?
++ Biri
+- İkisi
+- Üçü
+- Hiçbiri
+= Kur'an faizi dört aşamada ele alır; ilki Mekke'de, üçü Medine'de inmiştir.
+? 3 | Semantik kelimesini terim manasıyla ilk kullanan kişi kimdir?
++ Michel Bréal
+- H. Reisig
+- Toshihiko İzutsu
+- Schleiermacher
+= Alman dilci H. Reisig semantiğin kurucusudur; Fransız Michel Bréal onu sağlamlaştırmış ve 1883'teki makalesinde terimi ilk kez kullanmıştır.
+? 3 | Kur'ân'ı Arap diliyle tefsir etmeye çalışan ilk kişi kimdir?
++ Abdullah b. Abbas
+- Hz. Ömer
+- Hz. Ali
+- Zemahşerî
+= Hz. Ömer cahiliye şiirinin öğrenilmesini teşvik etmiş, nahiv Hz. Ali'nin katkılarıyla kurulmuştur; Kur'an'ı Arap diliyle tefsir eden ilk kişi İbn Abbas'tır.
+? 3 | «عقل» kelimesinin esas manası hangisidir?
++ Devenin kösteği, bağlamak
+- Düşünmek, anlamak
+- Kalp
+- İlim
+= Esas mana kelimenin her sistemde koruduğu anlamdır (köstek, bağlamak); düşünmek ve anlamak ise münasebet sisteminden doğan izâfî manadır.
+? 3 | «منافق» kelimesinin önce tarla faresi için kullanılıp sonra iman ile küfür arasında gidip gelenlere ad olması hangi anlam değişmesine örnektir?
++ Anlam genişlemesi
+- Anlam daralması
+- Anlam kayması
+- Eş anlamlılık
+= Bir varlığın bir türünü gösteren kelimenin zamanla daha geniş bir alana delalet etmesi anlam genişlemesidir.
+? 3 | Salât, savm, rükû ve sücûd kelimeleri hangi anlam değişmesine uğramıştır?
++ Anlam daralması
+- Anlam genişlemesi
+- Anlam kayması
+- Çok anlamlılık
+= Bu kelimeler Kur'an ve Sünnet ile belli ibadetlere ad olarak, daha önce anlattıklarının bir türünü anlatır hâle gelmiştir.
+? 3 | «ملك» kelimesinin tanrısallık atfedilen bir kelimeden itaatkâr nurani varlıkların adına dönüşmesi neye örnektir?
++ Anlam kayması
+- Anlam daralması
+- Anlam genişlemesi
+- en-Nezâir
+= Kelimenin önceki anlamından tamamen ayrı bir anlama delalet eder hâle gelmesi anlam kaymasıdır.
+? 3 | Semantik ile Garîbü'l-Kur'an arasındaki farklardan hangisi doğrudur?
++ Garîbü'l-Kur'an yalnız yabancı kelimeleri, semantik bütün anahtar kelimeleri inceler
+- İkisi de metnin bütününü yorumlar
+- Semantik subjektif, Garîbü'l-Kur'an objektiftir
+- Garîbü'l-Kur'an kelimelerin esas ve izâfî manalarını inceler
+= Garîbü'l-Kur'an'da karşılık bulununca mesele biter; semantik ise kelime grubu, esas–izâfî mana, odak kelime ve anlam değişmelerini ele alır.
+? 3 | En'âm 6/21'deki «ظلم – افترى – كذب» kelimelerinin oluşturduğu ilişkiye ne ad verilir?
++ Semantik alan
+- Esas mana
+- Anlam kayması
+- Vücûh
+= Bir dilin bazı kelimeleri arasındaki kalıplaşmış anlam ilişkilerine semantik alan denir.
+? 3 | Necm 53/39 "İnsan için ancak çalıştığının karşılığı vardır" âyetini Beyzâvî, Kurtubî, Âlûsî ve Elmalılı nasıl anlamıştır?
++ Kişinin dünyada yaptıklarının karşılığını âhirette mutlaka göreceği şeklinde
+- Dünyada çalışan herkesin karşılığını alacağı şeklinde
+- Yalnız ibadetlerin sevabı şeklinde
+- Ticaretin teşviki şeklinde
+= Siyak–sibak birlikte düşünüldüğünde âyet âhiretteki karşılığı anlatır; toprağa düşen her tohumun yeşermemesi dünyada böyle bir kesinlik olmadığını gösterir.
+? 3 | «قوم» kelimesinin kökü ve kök manası hangisidir?
++ «قام»; dimdik, doğru şekilde ayakta durmak
+- «قوي»; güçlü olmak
+- «قال»; söylemek
+- «قمع»; bastırmak
+= Kavm, kurallara devamlı uygun hareket ettikçe yıkılmadan ayakta kalabilen topluluk olarak tanımlanabilir.
+? 4 | Hermenötiğin adını aldığı Hermes ile ilgili hangisi doğrudur?
++ Tanrıların mesajlarını kendi yorumlarını da katarak insanlara aktarırdı
+- Tanrıların mesajlarını olduğu gibi aktarırdı
+- Kitâb-ı Mukaddes'in ilk müfessiriydi
+- Bir Alman filozofuydu
+= Hermes'in bu faaliyeti yüzünden ilme hermenötik denmiş, Türkçeye "yorum bilim" olarak geçmiştir.
+? 4 | "Metin önce bir bütün hâlinde, sonra kelime ve cümlelerin tikel anlamlarıyla anlaşılmalıdır" diyen kimdir?
++ Schleiermacher
+- Dilthey
+- Hegel
+- Michel Bréal
+= Schleiermacher'e göre doğru anlam ancak bütünden parçaya gidilerek elde edilir.
+? 4 | "Bir eseri, o eseri meydana getirenden daha iyi anlamak" görüşü kime aittir ve neden Kur'an'a uygulanamaz?
++ Dilthey'e; çünkü Tanrı bir yazar değildir
+- Schleiermacher'e; çünkü Kur'an Arapçadır
+- Hegel'e; çünkü Kur'an tarihseldir
+- Dilthey'e; çünkü Kur'an mensuhtur
+= Bu yaklaşım subjektiftir; Kur'an insan ürünü değildir, müfessir kendini Allah'ın yerine koyamaz.
+? 4 | Tefsir ile te'vil arasındaki farklardan hangisi doğrudur?
++ Tefsir rivayete, te'vil dil kuralları ve aklî bilgilere dayanır
+- Tefsir yalnız ilâhî kitaplar için, te'vil bütün metinler için kullanılır
+- Tefsir işaret yoluyla anlaşılanı, te'vil açık anlamı açıklar
+- Tefsir genel anlama nihaî açıklama getirir
+= Tefsir açık anlamı rivayete dayanarak ve parça parça açıklar, her metin için kullanılır; te'vil işaretle anlaşılanı dil ve akla dayanarak açıklar, yalnız ilâhî kitaplar için kullanılır.
+? 4 | Hermenötik neden Kitâb-ı Mukaddes'e uygulanabilir bulunur?
++ Muharreftir; hermenötik onun akıl dışılığını ve bilimle uyuşmazlığını gidermek için doğmuş tarihselci bir üründür
+- Kitâb-ı Mukaddes Arapça değildir
+- Kitâb-ı Mukaddes'in tefsir usulü yoktur
+- Kitâb-ı Mukaddes tek yazarlıdır
+= Kur'an'da ne tahrif, ne akıl dışılık, ne de bilimle uyuşmazlık vardır; bu yüzden hermenötiğe ihtiyaç duymaz.
+? 4 | Tefsir usulü ile hermenötik arasında hangi bağlamda ilişki vardır?
++ Yalnız te'vil (yorum) bağlamında
+- Rivayet bağlamında
+- Nesh bağlamında
+- Kıraat bağlamında
+= Hermenötik metnin anlamını anlama çabası olarak kabul edilirse, bu manada Kur'an'ı yorumlarken istifade edilebilir.
+? 5 | Lafzî, bâtınî ve tarihsel okumanın arkasındaki ekoller sırasıyla hangileridir?
++ Selefîlik – tasavvuf – modernistler
+- Tasavvuf – Selefîlik – modernistler
+- Modernistler – Şîa – Selefîlik
+- Mu'tezile – tasavvuf – Selefîlik
+= Lafzî okumanın arkasında Selefîlik, bâtınî okumanın arkasında tasavvuf, tarihsel okumanın arkasında modernistler vardır.
+? 5 | Selefiyye kavramının ilk kullanımı ya da kavramsal içeriğe kavuşması kimle ilişkilendirilir?
++ İbn Teymiyye
+- Ahmed b. Hanbel
+- Muhammed b. Abdülvehhâb
+- Ömer b. Abdülazîz
+= İbn Teymiyye ve İbn Kayyim'in çalışmalarıyla ehl-i hadis ekolü sistematik Selefîliğe dönüşmüştür.
+? 5 | Müteşâbih sıfatlar konusunda Selef ile Selefiyye arasındaki fark nedir?
++ Selef tefvîz yolunu izlemiş, Selefiyye ise müteşâbihleri zahirî manada alarak tecsîm ve teşbîhe düşmüştür
+- Selef zahirî manayı, Selefiyye tefvîzi esas almıştır
+- İkisi de te'vil yolunu izlemiştir
+- Selefiyye müteşâbihleri tamamen reddetmiştir
+= Selef susmuş, zahirden Allah'ı tenzih etmiş ve anlamı Allah'a bırakmıştır (tefvîz).
+? 5 | İbn Teymiyye'ye göre en güzel tefsir yönteminin sırası hangisidir?
++ Kur'an – Sünnet – sahabe kavli – (icma ettilerse) tâbiîn sözü
+- Sünnet – Kur'an – akıl – sahabe
+- Kur'an – akıl – Sünnet – icma
+- Sahabe – tâbiîn – Kur'an – Sünnet
+= Tefsirde asıl olan rivayet ile dile dayalı zahirî manadır; zahirden maksat Selef'in örfündeki zahirdir.
+? 5 | Selefiyye re'y ile tefsiri haram sayarken dayandığı hadisteki "ilim"i nasıl anlar?
++ Hadis
+- Arapça
+- Akıl
+- Kelam
+= Selefiyye "Kim Kur'an hakkında ilimsiz söz söylerse…" hadisindeki ilmi hadis olarak yorumlar. Oysa ashap Kur'an'ı re'y ve içtihadla da tefsir etmiştir.
+? 5 | İbn Teymiyye'ye göre hakikat–mecaz ayrımı ne zaman ortaya çıkmıştır?
++ Hicrî IV/X. asırda, müteahhirînin ıstılahında
+- Sahabe döneminde
+- Hicrî II. asırda Sîbeveyhi ile
+- Hicrî VII. asırda
+= Ona göre mecaz dilde olabilir, ama Kur'an'da yoktur; mecazı savunan Mu'tezile ve Eş'arîler yanlış yoldadır.
+? 5 | Selefî tarihî gelişimde "tevhîd-i amelî" anlayışı ve Osmanlı hilafetine karşı ayaklanmayı vacip görmesiyle bilinen isim kimdir?
++ Muhammed b. Abdülvehhâb
+- İbn Teymiyye
+- Ahmed b. Hanbel
+- İbn Kayyim
+= Muhammed b. Abdülvehhâb Peygamber devrinde olmayan her şeyi bid'at saydı; İbn Suud ile ittifak kurdu; hareketi Arap milliyetçiliğinin hazırlığı olarak da değerlendirilmiştir.
+? 5 | Literal okumanın doğurduğu problemlerden biri değildir?
++ Nassın anlamının izafîleştirilmesi
+- Şekilci ve statik bir din anlayışı
+- Naslara parçacı yaklaşım
+- Aşırı uçların doğması
+= Literal okuma tam tersine nassın anlamının mutlaklaştırılmasına yol açar.
+? 6 | İmâmiyye içinde dinin temel kaynağını imamların sözleri sayan ve içtihada kapalı olan yaklaşım hangisidir?
++ Ahbârîlik
+- Usûlîlik
+- Zeydiyye
+- İsmâiliyye
+= Ahbârîliğin öncüsü Muhammed Emîn el-Esterâbâdî'dir (ö. 1033/1624); Usûlîlik ise Kitap, sünnet, icma ve aklı kaynak sayıp içtihad yapar.
+? 6 | Şîa'da tahrif iddiasını reddeden âlimlerden biri değildir?
++ Ali b. İbrâhim el-Kummî
+- Şeyh Sadûk
+- Tûsî
+- Tabâtabâî
+= Tahrif rivayetleri Küleynî, Kummî ve Ayyâşî'nin eserlerinde geçer; Sadûk, Tûsî, Tabersî, Feyz el-Kâşânî, Belâğî ve Tabâtabâî tahrifi reddeder.
+? 6 | Şîî tahrif iddialarında Âl-i İmrân 3/110'daki hangi kelimenin aslında farklı olduğu ileri sürülür?
++ «أمة» kelimesinin «أئمة» olduğu
+- «خير» kelimesinin «أهل» olduğu
+- «الناس» kelimesinin «علي» olduğu
+- «تؤمنون» kelimesinin «تولّون» olduğu
+= İddiaya göre "ümmeten" kelimesi aslında "eimmeten" (imamlar) idi; bu iddialar imâmet tartışmalarından kaynaklanır.
+? 6 | Şîa'ya göre Kur'an'daki bâtın anlamı kim bilir?
++ Yalnız imamlar
+- Bütün mü'minler
+- Sûfîler
+- Kelamcılar
+= Şîa her âyetin zâhiri ve bâtını olduğunu, asıl önemlinin bâtın olduğunu ve onu yalnız imamların bildiğini kabul eder; "ilimde derinleşenler" de imamlardır.
+? 6 | Şîa'nın kıraatler ve yedi harf konusundaki görüşü hangisidir?
++ Kıraatler mütevâtir değildir; yedi harf rivayetleri kabul edilmez
+- Kıraatler mütevâtirdir; yedi harf kabul edilir
+- Yalnız İbn Mes'ûd kıraati geçerlidir
+- Kıraatler imamların içtihadıdır ve bağlayıcıdır
+= Şîa'ya göre kıraatler kurrânın içtihadıdır; Kur'an tek harf üzere inmiştir, ihtilaflar râvilerden kaynaklanır.
+? 6 | Şîî kaynaklarda Tevbe 9/12'nin hangi topluluk hakkında indiği söylenir?
++ Cemel ashâbı
+- Ümeyyeoğulları
+- Hâricîler
+- Ensar
+= Şîî kaynaklarda Peygamber'in vefatından sonraki olaylar nüzul sebebi gösterilmiştir; İbrâhîm 14/28'in Ümeyyeoğulları hakkında indiği iddia edilir.
+? 6 | Tûsî'ye göre aşağıdakilerden hangisi neshin şekillerinden biri değildir?
++ Hükmü sabit kalıp başka âyete taşınan
+- Lafzı sabit, hükmü neshedilen
+- Lafzı neshedilip hükmü baki kalan
+- Hem lafzı hem hükmü neshedilen
+= Tûsî et-Tıbyân'da neshin üç şeklini sayar: hükmü mensuh lafzı sabit, lafzı mensuh hükmü baki, ikisi birden mensuh.
+? 6 | Mushaf-ı Ali hakkında Şîî inanç hangisidir?
++ Hz. Ali'nin topladığı, mühürlediği ve Mehdî zuhur edince ortaya çıkacak mushaftır
+- Hz. Osman'ın çoğalttığı mushaflardan biridir
+- Mevcut mushafın üç katı büyüklüğündedir
+- Hz. Fâtıma'ya ait mushaftır
+= Mevcut mushafın üç katı olduğu iddia edilen Mushaf-ı Fâtıma'dır.
+? 7 | Kur'an'daki kıssalarda bir olayın bütün halkalarıyla peş peşe anlatılmasının istisnaları hangileridir?
++ Yûsuf kıssası ve Kasas sûresindeki Mûsâ kıssası
+- Nûh ve Hûd kıssaları
+- Ashâb-ı Kehf ve Zülkarneyn kıssaları
+- İbrâhim ve Lût kıssaları
+= Kur'an kompozisyona nadiren başvurur; kıssalar çoğunlukla münasebet gereği farklı sûrelere dağıtılarak anlatılır.
+? 7 | Kıssaların gerçek olmadığını iddia eden Mısırlı yazar kimdir?
++ Muhammed Ahmed Halefullah
+- Muhammed Beyyûmî Mehrân
+- Tevfîk Sıdkî
+- Ebû Reyye
+= Halefullah'a göre kıssalar tarihî değil, edebî ve temsilî anlatılardır.
+? 7 | Kur'an'da kıssalar için hiç kullanılmayan kelime hangisidir?
++ Hikâye «حكاية»
+- Kıssa «قصة»
+- Nebe' «نبأ»
+- Kasas «قصص»
+= Hikâye, gerçek ya da hayalî anlatılan her şeydir ve Kur'an'da kıssalar için kullanılmamıştır.
+? 7 | Kur'an ıstılahında "mesel" için hangisi doğrudur?
++ Hakikatte vuku bulmayan, ibret ve teşvik gibi gayeler için getirilen misaldir; kıssa ile aynı kategoride değildir
+- Kıssanın eş anlamlısıdır
+- Tarihî olayların ayrıntılı anlatımıdır
+- Yalnız peygamber kıssalarında kullanılır
+= Meseller kıssalarla aynı hedefe hizmet eder ama yapıca farklı bir üsluptur. Bir kıssanın "mesel" diye anılması onu gerçek dışı yapmaz.
+? 7 | "Nebe'" kelimesinin lügat anlamı hangisidir?
++ İlim veya zann-ı gâlib veren, yalandan uzak, önemli haber
+- Hayalî anlatı
+- Örnek ve ibret
+- İz sürmek
+= Kıssa ve nebe' kelimelerinin kök anlamları, Kur'an kıssalarının yalandan uzak, mutlak gerçek olaylar olduğunu gösterir.
+? 7 | Kur'an'ın boğulan Firavun'un cesedinin korunacağını bildirdiği âyet hangisidir?
++ Yûnus 10/92
+- Hûd 11/100
+- Kamer 54/15
+- Hicr 15/76
+= "Bugün senden sonra geleceklere ibret olman için cesedini kurtaracağız." Kamer 54/15 Nûh gemisi, Hicr 15/76 Lût kavmiyle ilgilidir.
+? 7 | Kıssaların tarihîliğini ispat amacıyla dört cildi bölgelere göre (Arap Yarımadası, Irak, Mısır, Suriye) düzenlenen eser hangisidir?
++ Dirâsât târîhiyye mine'l-Kur'âni'l-Kerîm
+- Ashâbü'l-Kehf ve'r-Rakîm
+- Kitâb-ı Mukaddes, Kur'an ve Bilim
+- Advâun ale's-Sünne
+= Eser Mısırlı Eski Çağ tarihi profesörü Muhammed Beyyûmî Mehrân'ındır.
+? 7 | "Bu (Kur'an) uydurulacak bir söz değildir" ifadesi hangi kıssanın sonunda geçer?
++ Yûsuf kıssası (Yûsuf 12/111)
+- İsa kıssası (Âl-i İmrân 3/62)
+- Ashâb-ı Kehf (Kehf 18/13)
+- Mûsâ ve Firavun (Kasas 28/3)
+= Âl-i İmrân 3/62 "Şüphesiz bu, gerçek kıssanın ta kendisidir" der; Kehf 18/13 ve Kasas 28/3 "bi'l-hak" ifadesini içerir.
+? 8 | Makâsıdü'ş-şerîa ile makâsıdü'l-Kur'an arasındaki ilişki hangisidir?
++ Umum–husus ilişkisi; birincisi ağırlıkla ahkâm âyetleriyle, ikincisi Kur'an'ın tamamıyla ilgilidir
+- İkisi tamamen aynıdır
+- Makâsıdü'ş-şerîa daha geniştir
+- Aralarında hiçbir ilişki yoktur
+= Makâsıdü'l-Kur'an Kur'an'ın tamamını maksatları ekseninde okumayı konu alır.
+? 8 | Fahreddin Râzî'ye göre Kur'an'ın bütününden maksat olan dört husus hangileridir?
++ İlâhiyyât, meâd, nübüvvet, kaza ve kader
+- Din, can, akıl, nesil
+- Tevhid, adalet, kolaylık, ahlak
+- İnanç, ahlak, teşrî, kıssalar
+= Din, can, akıl, nesil ve mal zarûriyyâttır; inanç, ahlak, teşrî ve kıssalar İbn Âşûr'un saydığı maksatlar arasındadır.
+? 8 | Kur'an'ın maksatlarını et-Tahrîr ve't-tenvîr'in mukaddimesinde sekiz maddede sayan kimdir?
++ İbn Âşûr
+- Reşîd Rızâ
+- Şâtıbî
+- Gazzâlî
+= Reşîd Rızâ Tefsîrü'l-Menâr'da on, Fahreddin Râzî dört maksat sayar.
+? 8 | Makâsıd düşüncesinin terim olarak yerleşmeye başladığı dönem ve ilk isim hangisidir?
++ Hicrî V. asır; Cüveynî
+- Hicrî II. asır; Şâfiî
+- Hicrî VIII. asır; Şâtıbî
+- Hicrî XIV. asır; İbn Âşûr
+= Cüveynî'yi Gazzâlî, İzz b. Abdisselâm, Karâfî ve özellikle Şâtıbî izlemiştir.
+? 8 | Şâtıbî'den sonra durgunluğa giren makâsıd düşüncesinde istisna kabul edilen isim kimdir?
++ Şah Veliyyullah Dihlevî
+- Seyyid Ahmed Han
+- Fahreddin Râzî
+- İbn Kayyim
+= Modern dönemde makâsıd Abduh, Reşîd Rızâ ve özellikle İbn Âşûr ile yeniden canlanmıştır.
+? 8 | Talâk 65/1'deki genel hükme aykırı bulduğu için üç talakla boşanan kadının nafaka ve mesken hakkı olmadığı rivayetini kabul etmeyen sahabîler kimlerdir?
++ Hz. Ömer ve Hz. Âişe
+- Hz. Ebû Bekir ve Hz. Osman
+- İbn Abbas ve İbn Mes'ûd
+- Hz. Ali ve Hz. Fâtıma
+= Bu, Kur'an'ın maksadına aykırı görülen rivayetin reddine örnek gösterilir.
+? 8 | Makâsıdî tefsirin meşruiyetine temel dayanak olarak gösterilen husus hangisidir?
++ Kur'an'ın tedebbürü emretmesi (Nisâ 4/82; Muhammed 47/24; Sâd 38/29)
+- Kıraatlerin mütevâtir olması
+- Nesh âyetleri
+- Hurûf-ı mukattaa
+= Kurtubî'ye göre bu âyetler lafızla yetinmeyip maksatları bilmeyi gerektirir; aynı zamanda Arap dilinin kabul etmediği te'vili yasaklar.
+? 8 | Zarûriyyât kapsamında korunan beş esas hangileridir?
++ Din, nefs, akıl, nesil, mal
+- Din, ilim, akıl, aile, devlet
+- İman, ibadet, ahlak, adalet, kolaylık
+- Can, mal, hürriyet, eşitlik, barış
+= Hâciyyât rahatlık sağlayan ihtiyaçlar, tahsîniyyât ahlaki güzelliklerdir.
+? 9 | Kur'an'ın lafzını Cebrâil'in şekillendirdiğini savunan isim kimdir?
++ Süleyman Ateş
+- Fazlurrahman
+- Muhammed Abduh
+- Hüseyin Atay
+= Bu görüş Ehl-i Sünnet inancına aykırıdır; âyetlere göre Cebrâil yalnız aracıdır, lafız da Allah'tandır.
+? 9 | Fazlurrahman'ın vahyin isnadı konusundaki görüşü hangisidir?
++ Anlam Peygamber'in kalbine indirildi, Peygamber zamanla lafza döktü
+- Lafız da mana da Allah'tandır
+- Lafzı Cebrâil şekillendirdi
+- Kur'an'ı Peygamber kendisi yazdı
+= Hem lafzın hem mananın Peygamber'e ait olduğu görüşü oryantalistlere aittir.
+? 9 | Garânîk olayının hiç yaşanmadığını, müşriklerin kendi yanlış yorumlarını yaydığını söyleyenler kimlerdir?
++ Mâtürîdî ve Kurtubî
+- Taberî
+- İbn Kesîr ve Demirci
+- Râzî
+= Taberî olayın yaşanıp iptal edildiğini, Râzî Peygamber'in uykulu iken söylediğini, İbn Kesîr ve Demirci şeytanın sesini taklit ettiğini söyler.
+? 9 | Mükerrer nüzul teorisi hangi amaçla ortaya atılmıştır?
++ Mekkî–Medenî ayrımı ve nüzul sebepleri arasındaki çelişkileri çözmek için
+- Kıraat farklarını açıklamak için
+- Neshi reddetmek için
+- Garânîk olayını açıklamak için
+= Zerkeşî'ye göre tekrar âyetin şanını yüceltmek, Suyûtî'ye göre ibret içindir; yine de temkinle yaklaşılması gereken bir metottur.
+? 9 | Kur'an'da lahn (yazı hatası) bulunabileceğini kabul edenler kimlerdir?
++ İbn Haldûn ve Âsım el-Cahderî
+- Taberî ve Zeccâc
+- Zemahşerî ve Râzî
+- Suyûtî ve Zerkeşî
+= Gerekçeleri Arap yazısının o dönemde gelişmemiş olmasıdır; çoğunluk (Taberî, Zeccâc, Zemahşerî, Râzî, Suyûtî) bu iddiayı reddeder.
+? 9 | Vahyin mevsûkiyetine gölge düşüren rivayetlerden "Ahzâb sûresi Bakara kadar uzundu" sözü kime nispet edilir?
++ Übey b. Ka'b
+- Hz. Âişe
+- Ebû Mûsâ el-Eş'arî
+- İbn Mes'ûd
+= Hz. Âişe'ye recm ve süt emme âyeti, Ebû Mûsâ'ya unutulan sûreler, İbn Mes'ûd'a Fâtiha ve Muavvizeteyn'i yazmaması nispet edilir.
+? 10 | Kur'âncılığın iki ana eğiliminden birincisi hangisidir?
++ Kur'an dışında hiçbir kaynağı prensip olarak kabul etmeyenler (Ehl-i Kur'ân, Edip Yüksel)
+- Sünneti ve mezhepleri bütünüyle kabul edenler
+- Yalnız ibadetlerde sünneti kabul edenler
+- Kur'an'ı tarihsel sayanlar
+= İkinci eğilim, Kur'an dışı kaynakları prensipte reddetmeyip Kur'an'a uygunluğuna göre seçmeci biçimde alanlardır.
+? 10 | İslam tarihinde sünneti toptan reddeden fırka olmadığına delil olarak hangisi gösterilir?
++ İbâdî Rebî' b. Habîb'in el-Câmiu's-sahîh'inin bir hadis kitabı olması
+- Mu'tezile'nin hadis kitabı yazmaması
+- Nazzâm'ın sünnetin delil oluşunu reddetmesi
+- Hâricîlerin bütün rivayetleri reddetmesi
+= Mu'tezile eserlerinin hiçbirinde sünnetin toptan inkârı yoktur; en aşırı eleştirmen Nazzâm bile sünnetin delil oluşunu reddetmez.
+? 10 | Kur'âniyyûn ekolüne Hint alt kıtasında önderlik edenler arasında değildir?
++ Muhammed Tevfîk Sıdkî
+- Seyyid Ahmed Han
+- Abdullah Çekrâlevî
+- Muhibbü'l-Hak Azîmâbâdî
+= Tevfîk Sıdkî Mısır'daki önderlerdendir.
+? 10 | Seyyid Ahmed Han'ın görüşlerinden biri değildir?
++ Cihadın saldırı amaçlı olduğu
+- Mucizelerin inkârı
+- Âyetlerde neshin reddi
+- Hindistan'ın dârü'l-İslâm olduğu
+= Ahmed Han cihadı savunmaya yönelik bir mekanizma sayıp İngilizlere karşı cihad ruhunu kırmıştır.
+? 10 | Hadis ve sünnet hakkındaki tartışmaları gündeme getiren ilk müsteşrik ve eseri hangisidir?
++ Goldziher – İslâmî Dersler
+- Schacht – İslâmî Dersler
+- Goldziher – İslâm Hukukunun Kaynakları
+- Montgomery Watt – İslâm Hukukunun Kaynakları
+= Goldziher'i "İslâm Hukukunun Kaynakları" adlı eseriyle Schacht takip etmiştir.
+? 10 | Türkiye'de Kur'an'a dönüş söylemini sistematik ve tutarlı şekilde ortaya koyan ilk kişi kimdir?
++ Hüseyin Atay
+- Edip Yüksel
+- Yaşar Nuri Öztürk
+- Mustafa İslâmoğlu
+= Atay'a göre dinin kaynağı Kur'an, sünnet ve içtihaddır; hadislerin sağlamlık ölçütü Kur'an'ın gaye ve felsefesine uygunluktur.
+? 10 | "İndirilen din – uydurulan din" sloganı hangi isimle anılır?
++ M. İslâmoğlu
+- Hüseyin Atay
+- Süleyman Ateş
+- Caner Taslaman
+= Bu slogana göre kendi benimsedikleri anlayış indirilmiş, Müslümanların Peygamber'den beri yaşadığı din ise uydurulmuş sayılır.
+? 10 | "2 milyon hadis" iddiasına verilen cevap hangisidir?
++ Aynı hadisin farklı senet ve lafızları ayrı sayılmıştır; mevkûf ve maktû' rivayetler de dahildir; rakam mübalağadır
+- Hadislerin tamamı uydurmadır
+- Peygamber günde 200 hadis söylemiştir
+- Bu rakam yalnız Buhârî'ye aittir
+= Hadis sayılarına dair rakamlar gerçek sayıyı değil mübalağayı ifade eder.
+? 10 | Sünnetin Kur'an karşısındaki işlevlerinden hangisi yanlış eşleştirilmiştir?
++ Mutlakını tahsis
+- Mübhemini tefsir
+- Mücmelini tafsil
+- Umumunu tahsis
+= Sünnet Kur'an'ın mutlakını takyid, umumunu tahsis eder.
+? 10 | Peygamber'in "Gazaba uğrayanlar Yahudiler, sapıklar Hıristiyanlardır" açıklaması neye örnektir?
++ Umumi bir kelimenin türlerinden birini zikretmeye; hasr ifade etmez
+- Neshe
+- Mücmelin tafsiline
+- Garîb kelimenin açıklanmasına
+= Bu tahdit için değil, "zıddı karîbden kaçınılması emredilirse zıddı baîdden kaçınmak evlâdır" kabilindendir.
+? 10 | "Kur'an'ın onda dokuzunun anlaşılması tarihî şartların bilinmesine bağlıdır" görüşü kime aittir?
++ Fazlurrahman
+- Tevfîk Sıdkî
+- Seyyid Ahmed Han
+- Hüseyin Atay
+= Bu görüş de "Kur'an kendini açıklamaya yeter" görüşü gibi aşırı bulunur.
+? 11 | Bilimsel tefsire karşı çıkarak "Kur'an ümmî topluma hitap eder, onun anlayabileceği kadar ilim içerir" diyen kimdir?
++ Şâtıbî
+- Gazâlî
+- Suyûtî
+- Seyyid Kutub
+= Şâtıbî'ye göre sahabe de bu tarz bilimsel anlamlar çıkarmamıştır.
+? 11 | Bilimsel tefsiri savunurken En'âm 6/38'i ("Kitap'ta hiçbir şeyi eksik bırakmadık") temel alan kimdir?
++ Suyûtî
+- Zehebî
+- Şâtıbî
+- Elmalılı
+= Gazâlî de Kur'an'da her ilmin özü bulunduğunu savunur, ama bilimsel keşif amacıyla değil genel manada.
+? 11 | Zehebî'nin bilimsel tefsire itirazları hangi üç açıdandır?
++ Dil, belâgat, itikad
+- Fıkıh, kelam, tasavvuf
+- Rivayet, dirayet, işaret
+- Tarih, coğrafya, astronomi
+= Dil: sonradan oluşan mana lafza yüklenemez; belâgat: zarar verir; itikad: teoriler geçicidir, Kur'an'a şüphe düşürür.
+? 11 | Elmalılı Hamdi Yazır'ın bilimsel tefsir için koyduğu şartlardan biri değildir?
++ Âyetler bilimin son verilerine göre yeniden yorumlanmalıdır
+- Bilimsel tefsir inanç konusu yapılmamalıdır
+- Bilim Kur'an'a göre değerlendirilmelidir
+- Âyetlerin anlamı bilimle sınırlanamaz
+= Elmalılı'ya göre Kur'an bilimden üstündür; âyetler bilime göre değil, bilim Kur'an'a göre değerlendirilir.
+? 11 | Bilimsel tefsire ilişkin genel değerlendirmede hangisi yer almaz?
++ Bilimsel tefsir bir inanç esası hâline getirilmelidir
+- Bilimsel veriler geçici olabilir
+- Kur'an'ın esas amacı hidayet ve ahlaktır
+- Edebî i'caza zarar verebilir
+= Bilimsel tefsir bilgiye ulaşmada bir yöntem olabilir, ama inanç konusu hâline getirilmemelidir.

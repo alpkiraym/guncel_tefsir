@@ -1,0 +1,50 @@
+# Bilimsel Tefsir Meselesi
+> Bilimsel tefsirin tanımı ve kökeni; bilimsel tefsiri savunanlar, karşı çıkanlar ve şartlı kabul edenler; Elmalılı'nın şartları ve genel değerlendirme.
+
+## Bilimsel Tefsir Nedir?
+: Bilimsel tefsir = Kur'an'daki bazı âyetlerin fen ve tabiat ilimlerine işaret ettiğini savunan ve bu âyetleri bilimsel gelişmeler ışığında açıklamaya çalışan yaklaşım. İlmî tefsir de denir.
+¶ Kökeni **Gazâlî**'ye kadar götürülür; ancak sistematik olarak **20. yüzyılda** öne çıkmıştır.
+* Bilimsel tefsir âyetlerin fen ve tabiat ilimlerine işaret ettiğini savunup onları bilimsel gelişmelerle açıklar; kökeni Gazâlî'ye götürülür, sistematik olarak 20. yüzyılda öne çıkmıştır.
+
+## Bilimsel Tefsiri Savunanlar
+- **Gazâlî:** Kur'an'da her ilmin özü bulunduğunu savunur; ama bilimsel keşif amacıyla değil, genel manada.
+- **Suyûtî:** "Kur'an'da hiçbir eksik bırakılmadı" (En'âm 6/38) âyetini temel alır.
+@ مَا فَرَّطْنَا فِي الْكِتَابِ مِنْ شَيْءٍ | "Biz Kitap'ta hiçbir şeyi eksik bırakmadık." (En'âm 6/38)
+* Bilimsel tefsiri savunanlar: Gazâlî (Kur'an'da her ilmin özü vardır, ama genel manada) ve Suyûtî (En'âm 6/38: Kitap'ta hiçbir şey eksik bırakılmadı).
+
+## Bilimsel Tefsire Karşı Olanlar
+- **Şâtıbî:** Kur'an **ümmî bir topluma** hitap ettiği için o toplumun anlayabileceği kadarıyla ilim içerir. Sahabe bu tarz bilimsel anlamlar çıkarmamıştır.
+### Zehebî'nin itirazları
+1. **Dil açısından:** Kavramlar sonradan değişmiştir. Kur'an'ın ilk muhataplarının bilmediği manalar lafza sonradan yüklenemez.
+2. **Belâgat açısından:** Her ilmin Kur'an'da var olduğunu söylemek belâgata zarar verir.
+3. **İtikad açısından:** Bilimsel teoriler geçici olabilir, bu yüzden Kur'an'a zarar verir; Kur'an'a şüphe düşürür.
+! Sonuç: Kur'an'ın amacı **bilim üretmek değil, hidayet vermektir.** Bilimle ilgisi ancak **tefekkür ve ibret** yönüyledir.
+| Açı | Zehebî'nin itirazı
+| Dil | Kavramlar sonradan değişti; ilk muhatabın bilmediği mana lafza yüklenemez
+| Belâgat | Her ilmin Kur'an'da olduğunu söylemek belâgata zarar verir
+| İtikad | Teoriler geçicidir; Kur'an'a şüphe düşürür
+* Şâtıbî: Kur'an ümmî topluma hitap eder, onun anlayacağı kadar ilim içerir; sahabe bilimsel anlam çıkarmamıştır.
+* Zehebî'nin itirazları: dil (sonradan oluşan mana lafza yüklenemez), belâgat (zarar verir), itikad (teoriler geçicidir, Kur'an'a şüphe düşürür).
+
+## Şartlı Kabul Edenler
+- **Seyyid Kutub:** Kur'an'a bilimsel teoriler **zorla yüklenemez.** Ancak bilim verileri bazı âyetlerin anlaşılmasına yardımcı olabilir.
+### Elmalılı Hamdi Yazır'ın şartları
+1. Bilimsel tefsir bir **inanç konusu** hâline getirilmemeli.
+2. **Kur'an bilimden üstündür;** âyetler bilime göre değil, bilim Kur'an'a göre değerlendirilmelidir.
+3. Âyetlerin anlamı **bilimle sınırlanamaz.**
+| Tutum | Temsilci | Görüşü
+| Savunanlar | Gazâlî · Suyûtî | Kur'an'da her ilmin özü vardır (En'âm 6/38)
+| Karşı olanlar | Şâtıbî · Zehebî | Kur'an ümmî topluma hitap eder; dil, belâgat, itikad açısından sakıncalıdır
+| Şartlı kabul | Seyyid Kutub · Elmalılı | Teoriler zorla yüklenemez; bilim Kur'an'a göre değerlendirilir
+* Seyyid Kutub: Teoriler Kur'an'a zorla yüklenemez, ama bilim verileri anlamaya yardım edebilir.
+* Elmalılı'nın şartları: bilimsel tefsir inanç konusu yapılmamalı; bilim Kur'an'a göre değerlendirilmeli; âyetin anlamı bilimle sınırlanmamalı.
+
+## Değerlendirme
+1. Bilimsel veriler **geçici** olabilir; teori değişirse Kur'an yorumu da çürür.
+2. Kur'an'ın esas amacı **hidayet ve ahlaktır**, bilim değil.
+3. Kur'an'ın **edebî i'cazına** zarar verir.
+4. Bilimsel yorumlar baskın olursa **diğer anlam katmanları** ihmal edilebilir.
+5. **Batı menşeli bilime** karşı ihtiyatlı yaklaşmak gerekir.
+6. Kur'an'ın orijinal **mesajı, lafzı ve bağlamı** zedelenebilir.
+7. Bilimsel tefsir bilgiye ulaşmada bir yöntem olabilir, **inanç konusu hâline getirilmemelidir.**
+* Değerlendirme: Bilimsel veriler geçicidir; Kur'an'ın amacı hidayet ve ahlaktır; bilimsel tefsir edebî i'caza ve öteki anlam katmanlarına zarar verebilir; bir yöntem olabilir, ama inanç konusu yapılmamalıdır.

@@ -1,0 +1,102 @@
+# Vahiy Tarihi ile İlgili Problemler
+> Vahyin isnadı problemi (Allah'a, Cebrâil'e, Peygamber'e isnad); vahyin mevsûkiyetine gölge düşüren rivayetler; Garânîk olayı; mükerrer nüzul; Kur'an'da lahn varlığı sorunu.
+
+## Vahyin İsnadı Problemi
+### 1. Kur'an'ın Allah'a isnadı
+¶ Müslümanlara göre Kur'an **hem lafız hem mana olarak Allah'a aittir.** Cebrâil aracılığıyla Hz. Peygamber'e indirilmiştir. Kur'an Allah kelamıdır (**kelâmullah**), mucizedir. Eğer sadece manası ilahî olsaydı, mucize olamazdı.
+### 2. Kur'an'ın Cebrâil'e isnadı
+¶ **Süleyman Ateş** gibi bazı görüşler, Kur'an'ın lafzını Cebrâil'in şekillendirdiğini savunur. Ancak bu, Ehl-i Sünnet inancına aykırıdır. Âyetlere göre Cebrâil sadece aracıdır, lafzı da Allah'tan gelmiştir.
+### 3. Kur'an'ın Peygamber'e isnadı
+1. **Sadece lafzı Peygamber'e ait:** **Fazlurrahman**'a göre anlam kalbine indirildi, Peygamber zamanla lafza döktü.
+2. **Hem mana hem lafız Peygamber'e ait:** **Oryantalist** görüş. Peygamber'in Kur'an'ı kendi yazdığı iddia edilir.
+#### Cevap
+¶ Bu görüşler; Kur'an'ın **üslubu**, Peygamber'in **ümmî** oluşu, vahyin **gaybî haberler** içermesi, Kur'an'ın **hadislerden farklılığı** gibi sebeplerle reddedilir.
+| İsnad | Görüş | Temsilci
+| Allah'a | Lafız ve mana Allah'ındır; Kur'an kelâmullah ve mucizedir | Müslümanların genel kabulü
+| Cebrâil'e | Lafzı Cebrâil şekillendirmiştir | Süleyman Ateş
+| Peygamber'e (yalnız lafız) | Mana kalbe indi, Peygamber lafza döktü | Fazlurrahman
+| Peygamber'e (lafız ve mana) | Kur'an'ı Peygamber yazdı | Oryantalistler
+* Müslümanlara göre Kur'an lafız ve mana olarak Allah'ındır; yalnız manası ilahî olsaydı mucize olamazdı.
+* Süleyman Ateş lafzı Cebrâil'e, Fazlurrahman lafzı Peygamber'e, oryantalistler lafız ve manayı Peygamber'e isnad eder.
+* Bu görüşler Kur'an'ın üslubu, Peygamber'in ümmîliği, gaybî haberler ve Kur'an'ın hadislerden farklılığı ile reddedilir.
+
+## Vahyin Mevsûkiyetine Gölge Düşüren Rivayetler
+: Mevsûkiyet = Güvenilirlik; vahyin eksiksiz ve değiştirilmeden ulaştığına güven.
+¶ Bazı rivayetlerde Kur'an'dan bazı âyetlerin kaybolduğu iddia edilir:
+- **Hz. Âişe:** Recm ve süt emme âyeti keçi tarafından yenildi.
+- **Übey b. Ka'b:** Ahzâb sûresi Bakara kadar uzundu.
+- **Ebû Mûsâ el-Eş'arî:** Unutulan sûrelerden bahseder.
+- **İbn Mes'ûd:** Fâtiha ve Muavvizeteyn'i mushafına almadı.
+#### Cevap
+- Bu rivayetler ya **zayıftır** ya da **yanlış anlaşılmıştır.**
+- Allah, Kur'an'ı koruyacağını açıkça bildirir (**Hicr 15/9**).
+- Mushaf toplama sürecinde titizlikle çalışılmıştır.
+@ إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ | "Şüphesiz Zikr'i (Kur'an'ı) biz indirdik, onun koruyucusu da elbette biziz." (Hicr 15/9)
+* Mevsûkiyete gölge düşüren rivayetler: Hz. Âişe (recm ve süt emme âyeti), Übey b. Ka'b (Ahzâb Bakara kadar uzundu), Ebû Mûsâ (unutulan sûreler), İbn Mes'ûd (Fâtiha ve Muavvizeteyn'i yazmadı).
+* Cevap: Rivayetler zayıftır ya da yanlış anlaşılmıştır; Allah Kur'an'ı koruyacağını bildirmiştir (Hicr 15/9); cem' titizlikle yapılmıştır.
+
+## Garânîk Olayı
+!! Olay: Necm sûresi 19-20. âyetler inince, şeytan "bunların şefaatleri umulur" sözünü araya soktu. Kureyşliler memnun oldu. Cebrâil gelince Resûlullah bu sözleri düzeltti.
+### Görüşler
+1. Olay yaşandı, şeytanın eklemesi sonra iptal edildi. (**Taberî** vb.)
+2. Peygamber uykulu iken söyledi. (**Râzî** vb.)
+3. Şeytan, Peygamber'in sesini taklit etti. (**İbn Kesîr, Demirci** vb.)
+4. Hiç yaşanmadı, müşrikler kendi yanlış yorumlarını yaydı. (**Mâtürîdî, Kurtubî**)
+#### Cevap
+- Rivayetler **senet bakımından zayıftır.**
+- Kur'an'ın **korunmuşluğu ilkesine aykırıdır.**
+- **Hac 52. âyet** olayın tamamen reddini zorlaştırsa da, vahyin Peygamber aracılığıyla bozulmadan iletildiği görüşü korunur.
+| Görüş | Temsilciler
+| Olay yaşandı, ekleme sonra iptal edildi | Taberî vb.
+| Peygamber uykulu iken söyledi | Râzî vb.
+| Şeytan Peygamber'in sesini taklit etti | İbn Kesîr, Demirci vb.
+| Hiç yaşanmadı, müşrikler yanlış yorumu yaydı | Mâtürîdî, Kurtubî
+* Garânîk: Necm 53/19-20'den sonra şeytanın "şefaatleri umulur" sözünü araya soktuğu iddiası.
+* Görüşler: yaşandı ve iptal edildi (Taberî), Peygamber uykuluydu (Râzî), şeytan sesini taklit etti (İbn Kesîr, Demirci), hiç yaşanmadı (Mâtürîdî, Kurtubî).
+* Cevap: Rivayetler senet bakımından zayıftır ve Kur'an'ın korunmuşluğuna aykırıdır; Hac 52 tam reddi zorlaştırsa da vahyin bozulmadan iletildiği görüşü korunur.
+
+## Mükerrer Nüzul
+: Mükerrer nüzul = Bir âyetin ya da sûrenin birden fazla kez indiği iddiası.
+¶ Bu iki şekilde olabilir:
+1. **Metinde tekrar:** Aynı âyet Kur'an'da farklı yerlerde geçer. Sorun yoktur.
+2. **Nüzulde tekrar:** Aynı âyet veya sûrenin farklı zaman ve yerlerde birden fazla kez inmiş olmasıdır. Asıl tartışma buradadır.
+### Amaçları
+- Farklı olaylara cevap vermek.
+- Aynı mesajı farklı kişilere iletmek.
+- Âyetin önemini vurgulamak.
+- Hüküm ve ibret etkisini artırmak.
+### Tarihî bağlam
+¶ **Mekkî/Medenî** ayrımı ve **nüzul sebepleri** arasındaki çelişkileri çözmek için bu teori ortaya atılmıştır.
+- **Zerkeşî:** Tekrar, âyetin şanını yüceltmek içindir.
+- **Suyûtî:** İnsanların ibret alması hedeflenmiştir.
+### Sonuç
+¶ Mükerrer nüzul iddiaları, **rivayet çelişkilerini çözmek** amacıyla geliştirilmiştir. Ancak bu yaklaşım yeni problemlere de yol açar. O nedenle mükerrer nüzul, **temkinle yaklaşılması gereken** bir metottur. Esas olan, sahih rivayetleri esas alıp çelişkileri ilmî ölçülerle çözmektir.
+* Mükerrer nüzul: bir âyet veya sûrenin birden fazla kez indiği iddiası; metinde tekrar sorun değildir, tartışma nüzulde tekrardadır.
+* Mekkî–Medenî ayrımı ve nüzul sebepleri arasındaki çelişkileri çözmek için ortaya atılmıştır; Zerkeşî'ye göre âyetin şanını yüceltmek, Suyûtî'ye göre ibret içindir.
+* Temkinle yaklaşılmalıdır; esas olan sahih rivayetlerle çelişkiyi ilmî ölçülerle çözmektir.
+
+## Kur'an'da Lahn Varlığı Sorunu
+: Lahn = Dilbilgisi hatası, yazım ya da telaffuz yanlışlığı; hem hata hem isabet anlamına da gelebilir.
+¶ Kur'an'da gramatik hata olup olmadığı tartışılmıştır.
+### Tartışmanın kaynağı
+- Sorun, Kur'an'ın ilk yazımı sırasında **vahiy kâtiplerinin** hata yapıp yapmadığı konusudur.
+- Peygamber döneminde vahiyler yazılır, bizzat Peygamber kontrol ederdi.
+- Sorun, esas olarak **Hz. Osman dönemindeki çoğaltma** süreciyle ilgilidir.
+### Lahne dair rivayetler
+- **Hz. Osman**'ın "Araplar bu hataları dilleriyle düzeltecek" dediği rivayet edilir.
+- **Urve b. Zübeyr**'in **Hz. Âişe**'ye bazı âyetlerdeki ifadeleri sorduğu, onun da "kâtipler yanlış yazmış" dediği aktarılır.
+### Lahni kabul edenler
+¶ **İbn Haldûn** ve **Âsım el-Cahderî** gibi bazı âlimler, yazı hatalarının mümkün olduğunu kabul eder. Gerekçeleri: Arap yazısının o dönemde gelişmemiş olması, harf şekillerinin yetersizliği.
+### Lahni reddedenler (çoğunluk görüşü)
+¶ **Taberî, Zeccâc, Zemahşerî, Râzî, Suyûtî** gibi büyük âlimler bu iddiayı reddeder. Delilleri:
+1. Arap sahabe dillerinde hata yapmaz.
+2. Peygamber'den işittikleri gibi yazmışlardır.
+3. Tüm sahabenin aynı hatayı yapması mantıksızdır.
+4. Hz. Osman titiz bir kişiydi; hatalı bir mushaftan razı olması mümkün değildir.
+5. **Tevatürle** gelen bir metinde böyle bir hata mümkün olamaz.
+| | Lahni kabul edenler | Lahni reddedenler
+| İsimler | İbn Haldûn, Âsım el-Cahderî | Taberî, Zeccâc, Zemahşerî, Râzî, Suyûtî
+| Gerekçe | Arap yazısı gelişmemişti; harf şekilleri yetersizdi | Sahabe dilde hata yapmaz; tevatür; Hz. Osman'ın titizliği
+* Lahn: dilbilgisi, yazım veya telaffuz hatası; tartışma esasen Hz. Osman dönemindeki çoğaltmayla ilgilidir.
+* Rivayetler: Hz. Osman'ın "Araplar dilleriyle düzeltir" sözü; Hz. Âişe'nin Urve'ye "kâtipler yanlış yazmış" demesi.
+* Lahni İbn Haldûn ve Âsım el-Cahderî mümkün görür; çoğunluk (Taberî, Zeccâc, Zemahşerî, Râzî, Suyûtî) reddeder: sahabe dilde hata yapmaz, tevatürle gelen metinde hata olmaz.

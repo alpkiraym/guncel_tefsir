@@ -1,0 +1,15 @@
+# Eser–müellif listesi. Biçim: ünite | bölüm başlığı | eser | müellif | not
+6 | Kur'an'ın Tahrifi Meselesi | el-Kâfî | Küleynî | tahrif rivayetlerinin geçtiği kaynaklardan
+6 | Kıraatler ve Yedi Harf | et-Tıbyân | Tûsî | okunan kıraatlerle amel konusunda icma olduğunu belirtir
+6 | Kıraatler ve Yedi Harf | Mecmaü'l-beyân | Tabersî
+7 | Tarihî Bilgiler ve Arkeolojik Keşifler | Dirâsât târîhiyye mine'l-Kur'âni'l-Kerîm | Muhammed Beyyûmî Mehrân | kıssaların tarihîliğini bölgelere göre dört ciltte ispat etmeye çalışır
+7 | Tarihî Bilgiler ve Arkeolojik Keşifler | Ashâbü'l-Kehf ve'r-Rakîm | Atıyye Abdülmu'tî Zâhide
+7 | Tarihî Bilgiler ve Arkeolojik Keşifler | Kitâb-ı Mukaddes Kur'an ve Bilim | Maurice Bucaille
+8 | Temel Kavramlar | et-Tahrîr ve't-tenvîr | İbn Âşûr | mukaddimesinde Kur'an'ın sekiz maksadını sayar
+8 | Temel Kavramlar | Tefsîrü'l-Menâr | Reşîd Rızâ | Muhammed Abduh ile; Kur'an'ın on maksadı
+10 | Kur'âncılığın İlk Dönemlerle Bağlantısı | el-Câmiu's-sahîh | Rebî' b. Habîb | erken dönem İbâdî âlimi; eser tamamen hadis kitabıdır
+10 | Kur'âncılık Söyleminin Ortaya Çıkma Sebepleri | İslâmî Dersler | Goldziher | hadis ve sünnet tartışmasını başlatan ilk müsteşrik
+10 | Kur'âncılık Söyleminin Ortaya Çıkma Sebepleri | İslâm Hukukunun Kaynakları | Schacht
+10 | Mısır ve Türkiye'deki Öncüler ve Savunucular | Advâun ale's-Sünneti'l-Muhammediyye | Ebû Reyye | sünnete yönelik şüpheleri toplar
+10 | Mısır ve Türkiye'deki Öncüler ve Savunucular | el-Kur'ân ve kefâ | Ahmed Subhî Mansûr
+10 | Mısır ve Türkiye'deki Öncüler ve Savunucular | el-İslâmu hüve'l-Kur'ânu vahdeh | Tevfîk Sıdkî | el-Menâr mecmuasındaki yazısı
